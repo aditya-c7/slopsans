@@ -20,6 +20,7 @@ with sync_playwright() as pw:
         "document.activeElement===document.querySelector('textarea')"
     )
     assert box.input_value() == ""
+    assert box.evaluate("e=>getComputedStyle(e).fontKerning==='normal'")
     page.evaluate("document.fonts.ready")
     assert page.evaluate("document.fonts.check('26px Slop')")
     requests = []
@@ -51,11 +52,33 @@ with sync_playwright() as pw:
     for w, h in [(1280, 800), (390, 844), (320, 630)]:
         page.set_viewport_size({"width": w, "height": h})
         assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+        assert box.evaluate("""e => {
+            const s = getComputedStyle(e);
+            const size = parseFloat(s.fontSize);
+            return size >= 16 && size <= 18 && parseFloat(s.lineHeight) >= size * 1.5
+                && e.clientWidth <= 720;
+        }""")
+        assert page.get_by_text("10 words", exact=True).is_visible()
         page.screenshot(path=out / f"example-{w}.png")
+    box.fill(
+        (
+            "In today's fast-paced world, it is essential to leverage cutting-edge technology "
+            "to unlock the full potential of your business. "
+        )
+        * 10
+    )
+    signal = page.locator("output")
+    signal.get_by_text("Strong AI-style signal", exact=False).wait_for()
+    assert "160" in signal.inner_text()
+    assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+    page.screenshot(path=out / "long-320.png")
+    assert not requests, requests
     box.fill("Here’s the thing.\n" * 350)
+    assert page.get_by_text("1,050 words", exact=True).is_visible()
     assert box.evaluate("e=>e.scrollHeight>e.clientHeight")
     page.get_by_role("button", name="Clear").click()
     assert box.input_value() == ""
+    assert not signal.is_visible()
     page.set_viewport_size({"width": 1280, "height": 800})
     page.screenshot(path=out / "blank.png")
     with page.expect_download() as event:

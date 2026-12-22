@@ -1,5 +1,5 @@
 {
-  "sha256": "d9f86ddbfd2947a393d68d380884e9d1a746f90eb072d37028ae1fb81cadc4c4",
+  "sha256": "b07f11cce850ef1c882fe05824de569589279056c24b7b1b5f20025c07d5ef45",
   "misses": [],
   "final": [
     {
@@ -15,7 +15,7 @@
       "text": "I wanted to take a moment to thank the team for a strong quarter.",
       "target": "I wanted to take a moment",
       "genre": "email",
-      "rendered": "[I wanted to take a moment] to thank the team for a strong quarter.",
+      "rendered": "[I wanted to take a moment to] thank the team for a strong quarter.",
       "partial": true,
       "hit": true,
       "false_alarm": false
@@ -492,9 +492,9 @@
       "text": "The best part? You can start today.",
       "target": "The best part?",
       "genre": "social",
-      "rendered": "The best part? You can start today.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[The best part?] You can start today.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -987,7 +987,7 @@
       "text": "This is where Docker comes into play for local development.",
       "target": "comes into play",
       "genre": "technical",
-      "rendered": "This is where Docker [comes into play] for local development.",
+      "rendered": "[This is where Docker comes into play] for local development.",
       "partial": true,
       "hit": true,
       "false_alarm": false
@@ -1086,7 +1086,7 @@
       "text": "Let's take a closer look at the generated SQL.",
       "target": "Let's take a closer look",
       "genre": "technical",
-      "rendered": "[Let's take a closer look] at the generated SQL.",
+      "rendered": "[Let's take a closer look at] the generated SQL.",
       "partial": true,
       "hit": true,
       "false_alarm": false
@@ -1437,7 +1437,7 @@
       "text": "The study sheds light on the complex relationship between sleep and memory.",
       "target": "sheds light on",
       "genre": "article",
-      "rendered": "The study [sheds light on] the complex relationship between sleep and memory.",
+      "rendered": "The study [sheds light on the complex relationship] between sleep and memory.",
       "partial": true,
       "hit": true,
       "false_alarm": false
@@ -1662,10 +1662,10 @@
       "text": "A skylight sheds light on the stairs at noon.",
       "target": "",
       "genre": "article",
-      "rendered": "A skylight [sheds light on] the stairs at noon.",
+      "rendered": "A skylight sheds light on the stairs at noon.",
       "partial": false,
       "hit": false,
-      "false_alarm": true
+      "false_alarm": false
     },
     {
       "text": "The editor drew an underscore beneath the missing word.",
@@ -1804,5 +1804,5 @@
     }
   ],
   "meets_goal": true,
-  "ms_per_pass": 5.47
+  "ms_per_pass": 5.26
 }

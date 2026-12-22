@@ -14,6 +14,7 @@ from fontTools.pens.ttGlyphPen import TTGlyphPen
 from fontTools.ttLib import TTFont
 from fontTools.ttLib.tables import otTables as ot
 
+from typography import design, restore_layout
 from positioning import compile_score
 
 source = Path("source")
@@ -55,9 +56,9 @@ def set_names(font):
     for i, value in {
         1: "Slop Sans",
         2: "Regular",
-        3: "Slop Sans Regular 3.010",
+        3: "Slop Sans Regular 3.100",
         4: "Slop Sans Regular",
-        5: "Version 3.010",
+        5: "Version 3.100",
         6: "SlopSans-Regular",
         10: "Passage scorer distilled from DualDet-v3-9B by EcoGPT https://ecogpt.com https://huggingface.co/ecogpt/dualdet-v3-9b",
     }.items():
@@ -65,8 +66,13 @@ def set_names(font):
 
 
 def underlines(font, glyphs):
-    layers = {}
     glyf = font["glyf"]
+    # Use foreground layers for both states so Chrome rasterizes them at the same weight.
+    layers = {
+        g: [(g, 0xFFFF)]
+        for g in set(font.getBestCmap().values())
+        if glyf[g].numberOfContours
+    }
     for name in sorted(glyphs):
         width, bearing = font["hmtx"][name]
         pen = TTGlyphPen(None)
@@ -187,6 +193,7 @@ def features(groups, letters):
     yield "languagesystem DFLT dflt; languagesystem latn dflt;"
     yield "feature ss01 { pos space 1; } ss01;"
     yield "feature ss02 { pos space 2; } ss02;"
+    yield "feature ss03 { pos space 3; } ss03;"
     for i, group in enumerate(groups.values()):
         yield f"@c{i} = [{' '.join(group)}];"
     yield "@word = [" + " ".join(sorted(letters)) + "];"
@@ -206,7 +213,8 @@ def features(groups, letters):
         return f"ignore sub {first}' {rest} {suffix};"
 
     for cue in CUES:
-        yield guard(cue, fmt(" ") + " @word")
+        if cue[-1].isalpha():
+            yield guard(cue, fmt(" ") + " @word")
 
     def mark(pattern):
         tokens = pattern.split()
@@ -233,6 +241,9 @@ def features(groups, letters):
                 )
     for prefix, suffix in [
         ("you don't need more ", ", you need"),
+        ("that's where ", " comes into play"),
+        ("this is where ", " comes into play"),
+        ("where ", " comes into play"),
         ("stop ", ", start"),
         ("stop ", " and start"),
         ("it's not about ", ", it's about"),
@@ -250,7 +261,9 @@ def features(groups, letters):
 
 def main():
     font = TTFont(source / "inter-regular.ttf", recalcTimestamp=False)
-    for tag in ("GSUB", "GPOS", "GDEF", "STAT"):
+    design(font)
+    original, gdef = font["GPOS"], font["GDEF"]
+    for tag in ("GSUB", "GPOS", "STAT"):
         del font[tag]
     set_names(font)
     cmap = font.getBestCmap()
@@ -262,6 +275,7 @@ def main():
     }
     letters = {g for c in ascii_lowercase for g in groups[c]}
     underlines(font, set().union(*groups.values()))
+    font.getReverseGlyphMap(rebuild=True)
     addOpenTypeFeaturesFromString(font, "\n".join(features(groups, letters)))
     gsub = font["GSUB"].table
     learned = set(learned_pairs())
@@ -274,14 +288,17 @@ def main():
         dictionary(font, groups, words, letters | {g + ".flag" for g in letters})
     )
     model = json.loads((source / "model.json").read_text())
+    rank = json.loads((source / "rank.json").read_text())
     previous = json.loads((source.parent / "training/v2.json").read_text())
-    font["GPOS"].table.LookupList.Lookup.clear()
+    font["GDEF"] = gdef
+    restore_layout(font, original)
     compile_score(font, model["weights"], "ss01")
     compile_score(font, previous["weights"], "ss02")
-    font["head"].fontRevision = 3.01
+    compile_score(font, rank["weights"], "ss03")
+    font["head"].fontRevision = 3.10
     demo = out / "index.html"
     html = demo.read_text()
-    for key, params in [("font", model), ("conservative", previous)]:
+    for key, params in [("font", model), ("conservative", previous), ("rank", rank)]:
         html = re.sub(
             rf"{key}Cutoff = -?\d+", f"{key}Cutoff = {params['threshold']}", html
         )

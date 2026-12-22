@@ -1,0 +1,540 @@
+{
+  "all": {
+    "EcoGPT": {
+      "auc": 0.9683,
+      "human": 17,
+      "detected": 1129,
+      "recall": 0.61027,
+      "pairs": 1850
+    },
+    "ss01": {
+      "auc": 0.83033,
+      "human": 18,
+      "detected": 179,
+      "recall": 0.09676,
+      "pairs": 1850
+    },
+    "ss02": {
+      "auc": 0.8804,
+      "human": 18,
+      "detected": 800,
+      "recall": 0.43243,
+      "pairs": 1850
+    },
+    "ss03": {
+      "auc": 0.95897,
+      "human": 18,
+      "detected": 1162,
+      "recall": 0.62811,
+      "pairs": 1850
+    },
+    "matched_budget": {
+      "EcoGPT": {
+        "human": 17,
+        "detected": 1129
+      },
+      "ss03": {
+        "human": 17,
+        "detected": 1127
+      }
+    },
+    "fixed_cutoff": {
+      "cutoff": 1292,
+      "human": 47,
+      "detected": 1291
+    },
+    "recall_difference_95pct": {
+      "ss01": [
+        0.45351,
+        0.58272
+      ],
+      "ss02": [
+        0.12646,
+        0.22865
+      ],
+      "EcoGPT": [
+        -0.11082,
+        0.08434
+      ]
+    }
+  },
+  "HC3": {
+    "EcoGPT": {
+      "auc": 0.99996,
+      "human": 5,
+      "detected": 499,
+      "recall": 0.998,
+      "pairs": 500
+    },
+    "ss01": {
+      "auc": 0.97557,
+      "human": 5,
+      "detected": 294,
+      "recall": 0.588,
+      "pairs": 500
+    },
+    "ss02": {
+      "auc": 0.98789,
+      "human": 5,
+      "detected": 426,
+      "recall": 0.852,
+      "pairs": 500
+    },
+    "ss03": {
+      "auc": 0.99073,
+      "human": 5,
+      "detected": 440,
+      "recall": 0.88,
+      "pairs": 500
+    },
+    "matched_budget": {
+      "EcoGPT": {
+        "human": 5,
+        "detected": 499
+      },
+      "ss03": {
+        "human": 5,
+        "detected": 440
+      }
+    },
+    "fixed_cutoff": {
+      "cutoff": 1292,
+      "human": 2,
+      "detected": 409
+    },
+    "recall_difference_95pct": {
+      "ss01": [
+        0.09395,
+        0.56205
+      ],
+      "ss02": [
+        -0.048,
+        0.148
+      ],
+      "EcoGPT": [
+        -0.19,
+        -0.072
+      ]
+    }
+  },
+  "cnn": {
+    "EcoGPT": {
+      "auc": 0.96239,
+      "human": 2,
+      "detected": 173,
+      "recall": 0.865,
+      "pairs": 200
+    },
+    "ss01": {
+      "auc": 0.91736,
+      "human": 2,
+      "detected": 81,
+      "recall": 0.405,
+      "pairs": 200
+    },
+    "ss02": {
+      "auc": 0.94848,
+      "human": 2,
+      "detected": 119,
+      "recall": 0.595,
+      "pairs": 200
+    },
+    "ss03": {
+      "auc": 0.95811,
+      "human": 2,
+      "detected": 118,
+      "recall": 0.59,
+      "pairs": 200
+    },
+    "matched_budget": {
+      "EcoGPT": {
+        "human": 2,
+        "detected": 173
+      },
+      "ss03": {
+        "human": 2,
+        "detected": 118
+      }
+    },
+    "fixed_cutoff": {
+      "cutoff": 1292,
+      "human": 1,
+      "detected": 92
+    },
+    "recall_difference_95pct": {
+      "ss01": [
+        -0.095,
+        0.515
+      ],
+      "ss02": [
+        -0.21,
+        0.31012
+      ],
+      "EcoGPT": [
+        -0.42,
+        -0.085
+      ]
+    }
+  },
+  "dialogsum": {
+    "EcoGPT": {
+      "auc": 0.97272,
+      "human": 1,
+      "detected": 108,
+      "recall": 0.66667,
+      "pairs": 162
+    },
+    "ss01": {
+      "auc": 0.94814,
+      "human": 1,
+      "detected": 79,
+      "recall": 0.48765,
+      "pairs": 162
+    },
+    "ss02": {
+      "auc": 0.9529,
+      "human": 1,
+      "detected": 99,
+      "recall": 0.61111,
+      "pairs": 162
+    },
+    "ss03": {
+      "auc": 0.9583,
+      "human": 1,
+      "detected": 97,
+      "recall": 0.59877,
+      "pairs": 162
+    },
+    "matched_budget": {
+      "EcoGPT": {
+        "human": 1,
+        "detected": 108
+      },
+      "ss03": {
+        "human": 1,
+        "detected": 97
+      }
+    },
+    "fixed_cutoff": {
+      "cutoff": 1292,
+      "human": 8,
+      "detected": 128
+    },
+    "recall_difference_95pct": {
+      "ss01": [
+        -0.09877,
+        0.38272
+      ],
+      "ss02": [
+        -0.22238,
+        0.22222
+      ],
+      "EcoGPT": [
+        -0.40741,
+        0.31481
+      ]
+    }
+  },
+  "imdb": {
+    "EcoGPT": {
+      "auc": 0.99982,
+      "human": 1,
+      "detected": 197,
+      "recall": 0.99495,
+      "pairs": 198
+    },
+    "ss01": {
+      "auc": 0.98829,
+      "human": 1,
+      "detected": 162,
+      "recall": 0.81818,
+      "pairs": 198
+    },
+    "ss02": {
+      "auc": 0.98541,
+      "human": 1,
+      "detected": 147,
+      "recall": 0.74242,
+      "pairs": 198
+    },
+    "ss03": {
+      "auc": 0.98518,
+      "human": 1,
+      "detected": 161,
+      "recall": 0.81313,
+      "pairs": 198
+    },
+    "matched_budget": {
+      "EcoGPT": {
+        "human": 1,
+        "detected": 197
+      },
+      "ss03": {
+        "human": 1,
+        "detected": 161
+      }
+    },
+    "fixed_cutoff": {
+      "cutoff": 1292,
+      "human": 2,
+      "detected": 166
+    },
+    "recall_difference_95pct": {
+      "ss01": [
+        -0.08586,
+        0.13636
+      ],
+      "ss02": [
+        -0.10606,
+        0.20215
+      ],
+      "EcoGPT": [
+        -0.27778,
+        -0.03535
+      ]
+    }
+  },
+  "pubmed": {
+    "EcoGPT": {
+      "auc": 0.99365,
+      "human": 2,
+      "detected": 192,
+      "recall": 0.96,
+      "pairs": 200
+    },
+    "ss01": {
+      "auc": 0.8424,
+      "human": 2,
+      "detected": 82,
+      "recall": 0.41,
+      "pairs": 200
+    },
+    "ss02": {
+      "auc": 0.88241,
+      "human": 2,
+      "detected": 81,
+      "recall": 0.405,
+      "pairs": 200
+    },
+    "ss03": {
+      "auc": 0.8831,
+      "human": 2,
+      "detected": 52,
+      "recall": 0.26,
+      "pairs": 200
+    },
+    "matched_budget": {
+      "EcoGPT": {
+        "human": 2,
+        "detected": 192
+      },
+      "ss03": {
+        "human": 2,
+        "detected": 52
+      }
+    },
+    "fixed_cutoff": {
+      "cutoff": 1292,
+      "human": 10,
+      "detected": 115
+    },
+    "recall_difference_95pct": {
+      "ss01": [
+        -0.265,
+        0.1
+      ],
+      "ss02": [
+        -0.24,
+        0.155
+      ],
+      "EcoGPT": [
+        -0.785,
+        -0.19
+      ]
+    }
+  },
+  "reserve": {
+    "EcoGPT": {
+      "auc": 0.97804,
+      "human": 3,
+      "detected": 166,
+      "recall": 0.33878,
+      "pairs": 490
+    },
+    "ss01": {
+      "auc": 0.94271,
+      "human": 4,
+      "detected": 205,
+      "recall": 0.41837,
+      "pairs": 490
+    },
+    "ss02": {
+      "auc": 0.99297,
+      "human": 4,
+      "detected": 437,
+      "recall": 0.89184,
+      "pairs": 490
+    },
+    "ss03": {
+      "auc": 0.99517,
+      "human": 4,
+      "detected": 448,
+      "recall": 0.91429,
+      "pairs": 490
+    },
+    "matched_budget": {
+      "EcoGPT": {
+        "human": 3,
+        "detected": 166
+      },
+      "ss03": {
+        "human": 3,
+        "detected": 431
+      }
+    },
+    "fixed_cutoff": {
+      "cutoff": 1292,
+      "human": 3,
+      "detected": 428
+    },
+    "recall_difference_95pct": {
+      "ss01": [
+        0.3898,
+        0.62041
+      ],
+      "ss02": [
+        -0.04903,
+        0.09801
+      ],
+      "EcoGPT": [
+        0.20816,
+        0.70204
+      ]
+    }
+  },
+  "science": {
+    "EcoGPT": {
+      "auc": 0.99861,
+      "human": 5,
+      "detected": 577,
+      "recall": 0.97797,
+      "pairs": 590
+    },
+    "ss01": {
+      "auc": 0.68331,
+      "human": 5,
+      "detected": 12,
+      "recall": 0.02034,
+      "pairs": 590
+    },
+    "ss02": {
+      "auc": 0.70237,
+      "human": 5,
+      "detected": 28,
+      "recall": 0.04746,
+      "pairs": 590
+    },
+    "ss03": {
+      "auc": 0.94414,
+      "human": 5,
+      "detected": 314,
+      "recall": 0.5322,
+      "pairs": 590
+    },
+    "matched_budget": {
+      "EcoGPT": {
+        "human": 5,
+        "detected": 577
+      },
+      "ss03": {
+        "human": 5,
+        "detected": 314
+      }
+    },
+    "fixed_cutoff": {
+      "cutoff": 1292,
+      "human": 24,
+      "detected": 381
+    },
+    "recall_difference_95pct": {
+      "ss01": [
+        0.42708,
+        0.57797
+      ],
+      "ss02": [
+        0.39992,
+        0.55424
+      ],
+      "EcoGPT": [
+        -0.52881,
+        -0.37797
+      ]
+    }
+  },
+  "reserve_clean": {
+    "EcoGPT": {
+      "auc": 0.97816,
+      "human": 3,
+      "detected": 164,
+      "recall": 0.33814,
+      "pairs": 485
+    },
+    "ss01": {
+      "auc": 0.94201,
+      "human": 4,
+      "detected": 201,
+      "recall": 0.41443,
+      "pairs": 485
+    },
+    "ss02": {
+      "auc": 0.99288,
+      "human": 4,
+      "detected": 432,
+      "recall": 0.89072,
+      "pairs": 485
+    },
+    "ss03": {
+      "auc": 0.99509,
+      "human": 4,
+      "detected": 443,
+      "recall": 0.9134,
+      "pairs": 485
+    },
+    "matched_budget": {
+      "EcoGPT": {
+        "human": 3,
+        "detected": 164
+      },
+      "ss03": {
+        "human": 3,
+        "detected": 426
+      }
+    },
+    "fixed_cutoff": {
+      "cutoff": 1292,
+      "human": 3,
+      "detected": 423
+    },
+    "recall_difference_95pct": {
+      "ss01": [
+        0.38763,
+        0.62062
+      ],
+      "ss02": [
+        -0.04747,
+        0.08247
+      ],
+      "EcoGPT": [
+        0.18552,
+        0.70515
+      ]
+    }
+  },
+  "reserve_overlap_pair_indices": [
+    11,
+    143,
+    348,
+    382,
+    430
+  ]
+}

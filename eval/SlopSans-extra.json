@@ -1,5 +1,5 @@
 {
-  "sha256": "d9f86ddbfd2947a393d68d380884e9d1a746f90eb072d37028ae1fb81cadc4c4",
+  "sha256": "b07f11cce850ef1c882fe05824de569589279056c24b7b1b5f20025c07d5ef45",
   "misses": [],
   "extra": [
     {
@@ -1804,5 +1804,5 @@
     }
   ],
   "meets_goal": false,
-  "ms_per_pass": 5.96
+  "ms_per_pass": 5.15
 }

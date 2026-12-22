@@ -1,5 +1,5 @@
 {
-  "sha256": "d9f86ddbfd2947a393d68d380884e9d1a746f90eb072d37028ae1fb81cadc4c4",
+  "sha256": "b07f11cce850ef1c882fe05824de569589279056c24b7b1b5f20025c07d5ef45",
   "misses": [],
   "unseen": [
     {
@@ -24,9 +24,9 @@
       "text": "I wanted to take a moment to thank you for your help with the move.",
       "target": "take a moment to",
       "genre": "email",
-      "rendered": "[I wanted to take a moment] to thank you for your help with the move.",
+      "rendered": "[I wanted to take a moment to] thank you for your help with the move.",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -42,18 +42,18 @@
       "text": "Your recent post on hiring really resonated with me.",
       "target": "really resonated with me",
       "genre": "email",
-      "rendered": "Your recent post on hiring really resonated with me.",
-      "partial": false,
-      "hit": false,
+      "rendered": "Your recent post on hiring [really resonated with me].",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "I’d love to explore synergies between our two companies.",
       "target": "explore synergies",
       "genre": "email",
-      "rendered": "I’d love to explore [synergies between] our two companies.",
+      "rendered": "I’d love to [explore synergies] between our two companies.",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -78,9 +78,9 @@
       "text": "Your patience has been instrumental in getting this project over the line.",
       "target": "instrumental in",
       "genre": "email",
-      "rendered": "Your patience has been instrumental in getting this project over the line.",
-      "partial": false,
-      "hit": false,
+      "rendered": "Your patience [has been instrumental in] getting this project over the line.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -114,9 +114,9 @@
       "text": "We offer tailored solutions for teams like yours.",
       "target": "tailored solutions",
       "genre": "email",
-      "rendered": "We offer tailored solutions for teams like yours.",
-      "partial": false,
-      "hit": false,
+      "rendered": "We offer [tailored solutions] for teams like yours.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -141,36 +141,36 @@
       "text": "If you require any further assistance, please let me know.",
       "target": "require any further assistance",
       "genre": "email",
-      "rendered": "[If you require any further] assistance, please let me know.",
+      "rendered": "If you [require any further assistance], please let me know.",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "We apologize for any inconvenience this may have caused.",
       "target": "any inconvenience this may have caused",
       "genre": "email",
-      "rendered": "[We apologize for any inconvenience] this may have caused.",
+      "rendered": "[We apologize for any inconvenience this may have caused].",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "Thank you for your continued support and trust.",
       "target": "continued support and trust",
       "genre": "email",
-      "rendered": "[Thank you for your continued support] and trust.",
+      "rendered": "[Thank you for your continued support and trust].",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "We appreciate your patience and understanding as we resolve this issue.",
       "target": "patience and understanding",
       "genre": "email",
-      "rendered": "[We appreciate your patience] and understanding as we resolve this issue.",
+      "rendered": "[We appreciate your patience and understanding] as we resolve this issue.",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -195,9 +195,9 @@
       "text": "I’m confident you’ll be a valuable asset to the team.",
       "target": "a valuable asset",
       "genre": "email",
-      "rendered": "I’m confident you’ll be a valuable asset to the team.",
-      "partial": false,
-      "hit": false,
+      "rendered": "I’m confident you’ll be [a valuable asset to] the team.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -249,27 +249,27 @@
       "text": "I’d be happy to walk you through the process on a quick call.",
       "target": "walk you through the process",
       "genre": "email",
-      "rendered": "[I’d be happy to] walk you through the process on a quick call.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[I’d be happy to] [walk you through the process] on a quick call.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "We’re here to support you every step of the way.",
       "target": "every step of the way",
       "genre": "email",
-      "rendered": "We’re here to support you every step of the way.",
-      "partial": false,
-      "hit": false,
+      "rendered": "We’re [here to support you every step of the way].",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "Looking forward to hearing from you soon.",
       "target": "hearing from you soon",
       "genre": "email",
-      "rendered": "[Looking forward to hearing from you] soon.",
+      "rendered": "[Looking forward to hearing from you soon].",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -582,9 +582,9 @@
       "text": "The best part? You can start today for free.",
       "target": "The best part",
       "genre": "social",
-      "rendered": "The best part? You can start today for free.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[The best part?] You can start today for free.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -627,7 +627,7 @@
       "text": "Consistency is the secret sauce behind every great newsletter.",
       "target": "the secret sauce",
       "genre": "social",
-      "rendered": "Consistency is [the secret sauce] behind every great newsletter.",
+      "rendered": "Consistency is [the secret sauce behind] every great newsletter.",
       "partial": true,
       "hit": true,
       "false_alarm": false
@@ -645,27 +645,27 @@
       "text": "Want to supercharge your productivity without burning out?",
       "target": "supercharge your productivity",
       "genre": "social",
-      "rendered": "Want to [supercharge your productivity] without burning out?",
+      "rendered": "[Want to supercharge your] productivity without burning out?",
       "partial": true,
-      "hit": true,
+      "hit": false,
       "false_alarm": false
     },
     {
       "text": "These five habits will transform the way you approach Mondays.",
       "target": "transform the way you",
       "genre": "social",
-      "rendered": "These five habits will [transform the way] you approach Mondays.",
+      "rendered": "These five habits will [transform the way you] approach Mondays.",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "Ready to level up your content strategy?",
       "target": "level up your",
       "genre": "social",
-      "rendered": "[Ready to level up] your content strategy?",
+      "rendered": "[Ready to level up your] content strategy?",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -762,18 +762,18 @@
       "text": "Words can’t express how grateful I am for this community.",
       "target": "Words can’t express",
       "genre": "social",
-      "rendered": "Words can’t express how grateful I am for this community.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[Words can’t express] how grateful I am for this community.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "Surround yourself with people who push you to be better.",
       "target": "push you to be",
       "genre": "social",
-      "rendered": "Surround yourself with people who push you to be better.",
-      "partial": false,
-      "hit": false,
+      "rendered": "Surround yourself with people who [push you to be better].",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -789,9 +789,9 @@
       "text": "Small steps, big results.",
       "target": "Small steps",
       "genre": "social",
-      "rendered": "Small steps, big results.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[Small steps, big results].",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -897,10 +897,10 @@
       "text": "The secret sauce tastes like mayo and pickle juice.",
       "target": "",
       "genre": "social",
-      "rendered": "[The secret sauce] tastes like mayo and pickle juice.",
+      "rendered": "The secret sauce tastes like mayo and pickle juice.",
       "partial": false,
       "hit": false,
-      "false_alarm": true
+      "false_alarm": false
     },
     {
       "text": "They changed the rules halfway through the game.",
@@ -1113,9 +1113,9 @@
       "text": "Here’s where the magic happens.",
       "target": "Here’s where the magic happens",
       "genre": "technical",
-      "rendered": "Here’s where the magic happens.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[Here’s where the magic happens].",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1167,9 +1167,9 @@
       "text": "This feature eliminates the need for manual configuration.",
       "target": "eliminates the need for",
       "genre": "technical",
-      "rendered": "This feature eliminates the need for manual configuration.",
-      "partial": false,
-      "hit": false,
+      "rendered": "This feature [eliminates the need for] manual configuration.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1194,9 +1194,9 @@
       "text": "There are a few key considerations when choosing a database.",
       "target": "a few key considerations",
       "genre": "technical",
-      "rendered": "There are a few key considerations when choosing a database.",
-      "partial": false,
-      "hit": false,
+      "rendered": "There are [a few key considerations] when choosing a database.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1212,9 +1212,9 @@
       "text": "Choosing the right framework can be a daunting task.",
       "target": "a daunting task",
       "genre": "technical",
-      "rendered": "Choosing the right framework can be a daunting task.",
-      "partial": false,
-      "hit": false,
+      "rendered": "Choosing the right framework can be [a daunting task].",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1230,9 +1230,9 @@
       "text": "This is where Docker comes into play.",
       "target": "where Docker comes into play",
       "genre": "technical",
-      "rendered": "This is where Docker [comes into play].",
+      "rendered": "[This is where Docker comes into play].",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1275,36 +1275,36 @@
       "text": "With that out of the way, we can create our first component.",
       "target": "With that out of the way",
       "genre": "technical",
-      "rendered": "With that out of the way, we can create our first component.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[With that out of the way], we can create our first component.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "Let’s take a closer look at the generated SQL.",
       "target": "take a closer look at",
       "genre": "technical",
-      "rendered": "[Let’s take a closer look] at the generated SQL.",
+      "rendered": "[Let’s take a closer look at] the generated SQL.",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "The following example demonstrates how to configure a custom timeout.",
       "target": "demonstrates how to",
       "genre": "technical",
-      "rendered": "The following example demonstrates how to configure a custom timeout.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[The following example demonstrates how to] configure a custom timeout.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "This approach offers the best of both worlds.",
       "target": "the best of both worlds",
       "genre": "technical",
-      "rendered": "This approach offers the [best of both worlds].",
+      "rendered": "This approach offers [the best of both worlds].",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1329,9 +1329,9 @@
       "text": "As your application grows, managing dependencies becomes more complex.",
       "target": "As your application grows",
       "genre": "technical",
-      "rendered": "As your application grows, managing dependencies becomes more complex.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[As your application grows], managing dependencies becomes more complex.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1680,9 +1680,9 @@
       "text": "This quiet village is a hidden gem on the coast.",
       "target": "a hidden gem",
       "genre": "article",
-      "rendered": "This quiet village is a [hidden gem] on the coast.",
+      "rendered": "This quiet village is [a hidden gem] on the coast.",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1716,18 +1716,18 @@
       "text": "The museum is a must-visit for art lovers.",
       "target": "a must-visit",
       "genre": "article",
-      "rendered": "The museum is a must-visit for art lovers.",
-      "partial": false,
-      "hit": false,
+      "rendered": "The museum is [a must-visit] for art lovers.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "Its influence extends far beyond the walls of the classroom.",
       "target": "extends far beyond",
       "genre": "article",
-      "rendered": "Its influence extends far beyond the walls of the classroom.",
-      "partial": false,
-      "hit": false,
+      "rendered": "Its influence [extends far beyond] the walls of the classroom.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1761,7 +1761,7 @@
       "text": "The study sheds light on the relationship between diet and sleep.",
       "target": "sheds light on",
       "genre": "article",
-      "rendered": "The study [sheds light on] the relationship between diet and sleep.",
+      "rendered": "The study [sheds light on the relationship] between diet and sleep.",
       "partial": true,
       "hit": true,
       "false_alarm": false
@@ -1779,18 +1779,18 @@
       "text": "This shift marks a turning point in the history of publishing.",
       "target": "a turning point in",
       "genre": "article",
-      "rendered": "This shift [marks a turning point] in the history of publishing.",
+      "rendered": "This shift [marks a turning point in] the history of publishing.",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "The industry is undergoing a profound transformation.",
       "target": "undergoing a profound transformation",
       "genre": "article",
-      "rendered": "The industry is undergoing a profound transformation.",
-      "partial": false,
-      "hit": false,
+      "rendered": "The industry is [undergoing a profound transformation].",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1833,9 +1833,9 @@
       "text": "There is no shortage of opinions on the subject.",
       "target": "no shortage of",
       "genre": "article",
-      "rendered": "There is no shortage of opinions on the subject.",
-      "partial": false,
-      "hit": false,
+      "rendered": "There is [no shortage of] opinions on the subject.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -2031,10 +2031,10 @@
       "text": "The lamp sheds light on the steps below.",
       "target": "",
       "genre": "article",
-      "rendered": "The lamp [sheds light on] the steps below.",
+      "rendered": "The lamp sheds light on the steps below.",
       "partial": false,
       "hit": false,
-      "false_alarm": true
+      "false_alarm": false
     },
     {
       "text": "Crews will pave the last mile of road in April.",
@@ -2163,6 +2163,6 @@
       "false_alarm": false
     }
   ],
-  "meets_goal": false,
-  "ms_per_pass": 5.46
+  "meets_goal": true,
+  "ms_per_pass": 5.31
 }

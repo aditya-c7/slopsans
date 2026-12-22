@@ -23,7 +23,7 @@
 
 Type **Let that sink in**. Now add **to the sand** directly after the last letter. The underline disappears as soon as “in” becomes “into.”
 
-The font does this with OpenType contextual alternates. The playground keeps your text in the browser. The [offline editor](dist/index.html) also has optional passage scorers distilled from [DualDet-v3-9B](https://huggingface.co/ecogpt/dualdet-v3-9b) by [EcoGPT](https://ecogpt.com).
+The font does this with OpenType contextual alternates. The playground counts words and checks the first 160 words of drafts of at least 45 words. Your text stays in the browser. The [offline editor](dist/index.html) also has optional passage scorers distilled from [DualDet-v3-9B](https://huggingface.co/ecogpt/dualdet-v3-9b) by [EcoGPT](https://ecogpt.com).
 
 ## Install
 
@@ -63,20 +63,27 @@ For the full offline editor, open `dist/index.html` in Chrome after cloning the 
 
 ## Benchmarks
 
-We tested 432 distinct synthetic English sentences. Each positive example had a specific phrase we wanted to underline.
+We tested 432 distinct synthetic English sentences. We used one of the two sets to develop the phrase rules, so these counts measure regression coverage.
 
 | What the font did | Count |
 | --- | ---: |
-| Underlined the entire target phrase | 131 of 215 |
-| Underlined only part of the target | 25 of 215 |
-| Missed the target entirely | 59 of 215 |
-| Flagged a control sentence | 4 of 217 |
+| Underlined the entire target phrase | 165 of 215 |
+| Underlined only part of the target | 12 of 215 |
+| Missed the target entirely | 38 of 215 |
+| Flagged a control sentence | 2 of 217 |
 
-A full match can include extra words. The font missed our 75% full-coverage goal. The [evaluation report](eval/report.html) includes individual examples.
+A full match can include extra words. On the separate 100-target set, full matches stayed at 55 with two false alarms on 100 controls. The [evaluation report](eval/report.html) includes individual examples.
 
-Separately, the v3 **passage scorer** agreed with EcoGPT on 85.4% of 3,700 held-out passages, up from 61.4% for v2. At its default cutoff, v3 also flagged 45.7% of human passages. Agreement measures how often two models make the same decision. Neither a score nor an underline establishes authorship.
+The **passage scorer** checks longer drafts. We measured the share of machine-written passages caught while allowing each model to flag at most 1% of human passages. We set thresholds separately for each row and model.
 
-[Training and evaluation methods](DESIGN.md) · [Raw scores](eval/fidelity.json) · [Film download](dist/Spare-Key.mp4) · [English captions](dist/Spare-Key.vtt)
+| Passages | v3.0 | v3.1 | EcoGPT |
+| --- | ---: | ---: | ---: |
+| Six sources used for selection, 1,850 pairs | 9.7% | 62.8% | 61.0% |
+| HAPE reserve after overlap filtering, 485 pairs | 41.4% | 91.3% | 33.8% |
+
+With exactly 17 human flags each on the six sources, v3.1 caught 1,127 passages and EcoGPT caught 1,129. With three each on the reserve, v3.1 caught 426 and EcoGPT caught 164. The reserve tests new documents from a familiar corpus. The editor uses a fixed threshold that flagged 47 of 1,850 human passages across the six sources. Neither a score nor an underline establishes authorship.
+
+[Training and evaluation methods](DESIGN.md) · [Benchmark results](eval/ranking.json) · [Film download](dist/Spare-Key.mp4) · [English captions](dist/Spare-Key.vtt)
 
 ## Credits
 

@@ -1,5 +1,5 @@
 {
-  "sha256": "d9f86ddbfd2947a393d68d380884e9d1a746f90eb072d37028ae1fb81cadc4c4",
+  "sha256": "b07f11cce850ef1c882fe05824de569589279056c24b7b1b5f20025c07d5ef45",
   "misses": [],
   "blind": [
     {
@@ -348,9 +348,9 @@
       "text": "The best part? It's completely free.",
       "target": "The best part",
       "genre": "social",
-      "rendered": "The best part? It's completely free.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[The best part?] It's completely free.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1084,5 +1084,5 @@
     }
   ],
   "meets_goal": true,
-  "ms_per_pass": 6.8
+  "ms_per_pass": 5.34
 }

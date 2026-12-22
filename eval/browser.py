@@ -55,6 +55,10 @@ with sync_playwright() as pw:
         page = browser.new_page(device_scale_factor=1)
         page.goto((base / "dist/index.html").as_uri())
         page.evaluate("document.fonts.ready")
+        assert page.locator("#editor").evaluate("""e=>{
+            const style = getComputedStyle(e)
+            return style.fontKerning === 'normal' && parseFloat(style.fontSize) <= 18
+        }""")
         for size in [1120, 390]:
             page.set_viewport_size({"width": size, "height": 844})
             assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
