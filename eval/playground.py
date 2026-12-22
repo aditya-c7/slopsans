@@ -1,0 +1,68 @@
+"""Exercise actual paste, editing, font shaping, mobile layout and video playback."""
+
+from io import BytesIO
+from pathlib import Path
+import sys
+from PIL import Image
+from playwright.sync_api import sync_playwright
+
+url = sys.argv[1] if len(sys.argv) > 1 else "http://localhost:3219"
+out = Path(".cache/playground")
+out.mkdir(exist_ok=True, parents=True)
+with sync_playwright() as pw:
+    browser = pw.chromium.launch(channel="chrome")
+    page = browser.new_page(permissions=["clipboard-read", "clipboard-write"])
+    page.set_default_timeout(5500)
+    page.goto(url)
+    box = page.get_by_role("textbox")
+    box.wait_for()
+    page.wait_for_function(
+        "document.activeElement===document.querySelector('textarea')"
+    )
+    assert box.input_value() == ""
+    page.evaluate("document.fonts.ready")
+    assert page.evaluate("document.fonts.check('26px Slop')")
+    requests = []
+    page.on("request", lambda req: requests.append(req.url))
+    page.evaluate("navigator.clipboard.writeText('Let that sink in')")
+    box.press("ControlOrMeta+v")
+    assert box.input_value() == "Let that sink in"
+
+    def red():
+        image = Image.open(BytesIO(box.screenshot())).convert("RGB")
+        return sum(
+            r > 170 and g < 130 and b < 140 for r, g, b in image.get_flattened_data()
+        )
+
+    assert red() > 50
+    box.press_sequentially("to the sand.")
+    assert red() == 0
+    box.press("ControlOrMeta+a")
+    box.press("Backspace")
+    page.get_by_role("button", name="Try example").click()
+    assert red() > 50
+    text = box.input_value()
+    toggle = page.get_by_role("switch")
+    toggle.click()
+    assert red() == 0 and box.input_value() == text
+    toggle.click()
+    assert red() > 50
+    assert not requests, requests
+    for w, h in [(1280, 800), (390, 844), (320, 630)]:
+        page.set_viewport_size({"width": w, "height": h})
+        assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
+        page.screenshot(path=out / f"example-{w}.png")
+    box.fill("Here’s the thing.\n" * 350)
+    assert box.evaluate("e=>e.scrollHeight>e.clientHeight")
+    page.get_by_role("button", name="Clear").click()
+    assert box.input_value() == ""
+    page.set_viewport_size({"width": 1280, "height": 800})
+    page.screenshot(path=out / "blank.png")
+    with page.expect_download() as event:
+        page.get_by_role("link", name="Download font").click()
+    assert event.value.path().read_bytes() == Path("dist/SlopSans.ttf").read_bytes()
+    page.goto(url + "/film")
+    page.locator("video").evaluate("v=>{v.muted=true;return v.play()}")
+    page.wait_for_function("document.querySelector('video').currentTime>0.25")
+    assert page.evaluate("document.querySelector('video').duration") == 74
+    browser.close()

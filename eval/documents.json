@@ -1,0 +1,22 @@
+{
+  "sha256": "61903605b2806bc50e813ca8680ac5e9faeb7bed6fe5867965dcb39cf0692675",
+  "pairs": 500,
+  "original": {
+    "human_flags": 43,
+    "ai_flags": 161,
+    "auc": 0.6242,
+    "recall_at_1pct": 0.166
+  },
+  "SlopSans": {
+    "human_flags": 49,
+    "ai_flags": 246,
+    "auc": 0.7107,
+    "recall_at_1pct": 0.258
+  },
+  "EcoGPT DualDet-v3-9B": {
+    "human_flags": 12,
+    "ai_flags": 500,
+    "auc": 1.0,
+    "recall_at_1pct": 0.998
+  }
+}

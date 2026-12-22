@@ -1,0 +1,1002 @@
+[
+  {
+    "text": "I hope this email finds you well as we head into the holiday season.",
+    "target": "I hope this email finds you well",
+    "genre": "email"
+  },
+  {
+    "text": "I wanted to take a moment to thank the team for a strong quarter.",
+    "target": "I wanted to take a moment",
+    "genre": "email"
+  },
+  {
+    "text": "I'm reaching out to explore a possible partnership between our studios.",
+    "target": "I'm reaching out to explore",
+    "genre": "email"
+  },
+  {
+    "text": "I hope this message finds you well and ready for the week ahead.",
+    "target": "I hope this message finds you well",
+    "genre": "email"
+  },
+  {
+    "text": "Your feedback is invaluable as we shape the next release.",
+    "target": "Your feedback is invaluable",
+    "genre": "email"
+  },
+  {
+    "text": "Thanks for your unwavering commitment to our customers.",
+    "target": "unwavering commitment",
+    "genre": "email"
+  },
+  {
+    "text": "Please don't hesitate to reach out if you have any questions.",
+    "target": "Please don't hesitate to reach out",
+    "genre": "email"
+  },
+  {
+    "text": "Let's dive into the highlights from last month's retreat.",
+    "target": "Let's dive into",
+    "genre": "email"
+  },
+  {
+    "text": "We're thrilled to announce our new referral program.",
+    "target": "We're thrilled to announce",
+    "genre": "email"
+  },
+  {
+    "text": "I'm excited to share the results of our pilot with you.",
+    "target": "I'm excited to share",
+    "genre": "email"
+  },
+  {
+    "text": "As we navigate these uncertain times, communication remains essential.",
+    "target": "As we navigate",
+    "genre": "email"
+  },
+  {
+    "text": "Together, we can make a meaningful impact in our community.",
+    "target": "make a meaningful impact",
+    "genre": "email"
+  },
+  {
+    "text": "Your dedication has not gone unnoticed by the board.",
+    "target": "Your dedication has not gone unnoticed",
+    "genre": "email"
+  },
+  {
+    "text": "I look forward to the opportunity to discuss how my experience fits your team.",
+    "target": "I look forward to the opportunity to",
+    "genre": "email"
+  },
+  {
+    "text": "Thank you for your continued support throughout this journey.",
+    "target": "Thank you for your continued support",
+    "genre": "email"
+  },
+  {
+    "text": "I trust this email finds you well after the long weekend.",
+    "target": "I trust this email finds you well",
+    "genre": "email"
+  },
+  {
+    "text": "Let's take our partnership to the next level with a joint launch.",
+    "target": "Let's take our partnership to the next level",
+    "genre": "email"
+  },
+  {
+    "text": "I'm confident that together we can exceed our targets.",
+    "target": "I'm confident that together",
+    "genre": "email"
+  },
+  {
+    "text": "Our goal is to empower you to make better decisions.",
+    "target": "empower you",
+    "genre": "email"
+  },
+  {
+    "text": "We remain committed to delivering exceptional service.",
+    "target": "We remain committed to",
+    "genre": "email"
+  },
+  {
+    "text": "Your insights would be greatly appreciated as we finalize the proposal.",
+    "target": "Your insights would be greatly appreciated",
+    "genre": "email"
+  },
+  {
+    "text": "I wanted to circle back on our conversation about pricing.",
+    "target": "I wanted to circle back",
+    "genre": "email"
+  },
+  {
+    "text": "It was an absolute pleasure connecting with you at the summit.",
+    "target": "It was an absolute pleasure",
+    "genre": "email"
+  },
+  {
+    "text": "We value your partnership and look forward to another successful year.",
+    "target": "We value your partnership",
+    "genre": "email"
+  },
+  {
+    "text": "Should you have any further questions, our team is here to help.",
+    "target": "Should you have any further questions",
+    "genre": "email"
+  },
+  {
+    "text": "Hope your knee's feeling better, Pete.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "I found your message in the spam folder this morning.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Could you take a moment to check the amount on line 12?",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Thanks for reaching out about the missing chair.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "The estimate includes two rounds of feedback.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Don't hesitate at the gate or it'll close on you.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "I can reach the top shelf if I stand on the stool.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Please share the results with Nadia before lunch.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Let's meet at the pool before the kids dive in.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "We're announcing the winner on Friday at noon.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Will the new map help visitors navigate the building?",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "That dent is from the impact of the trailer hitch.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "I missed your call while I was on the train.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "I look forward to seeing the twins again.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Thanks for covering the desk yesterday.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Can you let me know if this email makes it through?",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Take the lift to the next level and turn left.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Together the two invoices come to $370.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "You can change your password under Settings.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "We committed to six months in the lease.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "I'd appreciate a heads-up before the movers arrive.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Can you circle the parking lot on the map for me?",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "It was good to see you in Leeds.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Our partnership agreement expires in June.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Any questions about payroll should go to Mel.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Let that sink in for a second.",
+    "target": "Let that sink in",
+    "genre": "social"
+  },
+  {
+    "text": "Here's the thing about building a company alone.",
+    "target": "Here's the thing",
+    "genre": "social"
+  },
+  {
+    "text": "Unpopular opinion, but your calendar is your real strategy.",
+    "target": "Unpopular opinion",
+    "genre": "social"
+  },
+  {
+    "text": "Read that again before you book another meeting.",
+    "target": "Read that again",
+    "genre": "social"
+  },
+  {
+    "text": "The best part? You can start today.",
+    "target": "The best part?",
+    "genre": "social"
+  },
+  {
+    "text": "Spoiler alert, the secret is consistency.",
+    "target": "Spoiler alert",
+    "genre": "social"
+  },
+  {
+    "text": "Hot take of the day, productivity apps are making us slower.",
+    "target": "Hot take",
+    "genre": "social"
+  },
+  {
+    "text": "Nobody talks about the lonely side of freelancing.",
+    "target": "Nobody talks about",
+    "genre": "social"
+  },
+  {
+    "text": "Here's what I learned after shipping 30 apps in 30 days.",
+    "target": "Here's what I learned",
+    "genre": "social"
+  },
+  {
+    "text": "It's not about working harder, it's about working smarter.",
+    "target": "It's not about",
+    "genre": "social"
+  },
+  {
+    "text": "This changes everything for solo founders.",
+    "target": "This changes everything",
+    "genre": "social"
+  },
+  {
+    "text": "The future is here and it fits in your pocket.",
+    "target": "The future is here",
+    "genre": "social"
+  },
+  {
+    "text": "Your reminder that progress beats perfection.",
+    "target": "Your reminder that",
+    "genre": "social"
+  },
+  {
+    "text": "Stop scrolling if you're serious about growing your audience.",
+    "target": "Stop scrolling",
+    "genre": "social"
+  },
+  {
+    "text": "Here's why it matters for every creator on this platform.",
+    "target": "Here's why it matters",
+    "genre": "social"
+  },
+  {
+    "text": "I wish I knew this sooner in my career.",
+    "target": "I wish I knew this sooner",
+    "genre": "social"
+  },
+  {
+    "text": "Let's be honest, most of us are winging it.",
+    "target": "Let's be honest",
+    "genre": "social"
+  },
+  {
+    "text": "The results speak for themselves after just one week.",
+    "target": "The results speak for themselves",
+    "genre": "social"
+  },
+  {
+    "text": "Buckle up, because this launch is going to be wild.",
+    "target": "Buckle up",
+    "genre": "social"
+  },
+  {
+    "text": "This is your sign to finally start that newsletter.",
+    "target": "This is your sign to",
+    "genre": "social"
+  },
+  {
+    "text": "What if I told you that you could double your output by Friday?",
+    "target": "What if I told you",
+    "genre": "social"
+  },
+  {
+    "text": "The truth is, motivation only gets you so far.",
+    "target": "The truth is",
+    "genre": "social"
+  },
+  {
+    "text": "This tool is a game changer for anyone who edits video.",
+    "target": "game changer",
+    "genre": "social"
+  },
+  {
+    "text": "Drop a comment below if you want my template.",
+    "target": "Drop a comment below",
+    "genre": "social"
+  },
+  {
+    "text": "And guess what? It actually worked.",
+    "target": "And guess what?",
+    "genre": "social"
+  },
+  {
+    "text": "Dad finally got that sink in the upstairs bathroom.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Here's the thing I bought at the flea market yesterday.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "My opinion of the new kit improved after seeing it in person.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "I had to read that again because I missed the date.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "The best part of the sandwich was the pickle.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "The rear spoiler came off on the highway.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "That pan's still hot, take a towel.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Nobody at the library talks above a whisper.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "I learned to skate on that pond.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "The documentary is about a family from Cork.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Everything changes when the lights go out in the stadium.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "I left my copy of Future Shock on the bus.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Set a reminder for the ticket sale tomorrow.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "My phone won't stop scrolling on its own.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Does it matter which side of the foil faces up?",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Wish I could've made it to the show.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "I was honest with the kids about the dog.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "My lab results came in before dinner.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Please buckle up the toddler before we leave.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "The sign on the gate says dogs are welcome.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "I told you that jacket would fit.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "We got the truth out of him eventually.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "I found a six-disc changer in my old car.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "I dropped my keys below the bleachers.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Guess who just got a job at the zoo?",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Let's delve into the mechanics of async execution.",
+    "target": "Let's delve into",
+    "genre": "technical"
+  },
+  {
+    "text": "Under the hood, the scheduler maintains a queue of pending tasks.",
+    "target": "Under the hood",
+    "genre": "technical"
+  },
+  {
+    "text": "This library seamlessly integrates with your existing stack.",
+    "target": "seamlessly integrates",
+    "genre": "technical"
+  },
+  {
+    "text": "The new cache provides a robust solution for handling traffic spikes.",
+    "target": "robust solution",
+    "genre": "technical"
+  },
+  {
+    "text": "By leveraging native modules, developers can reduce startup costs.",
+    "target": "By leveraging",
+    "genre": "technical"
+  },
+  {
+    "text": "At its core, the framework is a dependency graph.",
+    "target": "At its core",
+    "genre": "technical"
+  },
+  {
+    "text": "It's important to note that the callback runs twice in development.",
+    "target": "It's important to note that",
+    "genre": "technical"
+  },
+  {
+    "text": "Let's break it down step by step.",
+    "target": "Let's break it down",
+    "genre": "technical"
+  },
+  {
+    "text": "Without further ado, let's build our first endpoint.",
+    "target": "Without further ado",
+    "genre": "technical"
+  },
+  {
+    "text": "This is where Docker comes into play for local development.",
+    "target": "comes into play",
+    "genre": "technical"
+  },
+  {
+    "text": "Now that we've covered the basics, we can tackle authentication.",
+    "target": "Now that we've covered the basics",
+    "genre": "technical"
+  },
+  {
+    "text": "The beauty of this approach lies in its simplicity.",
+    "target": "The beauty of this approach",
+    "genre": "technical"
+  },
+  {
+    "text": "In this comprehensive guide, we'll build a streaming client from scratch.",
+    "target": "In this comprehensive guide",
+    "genre": "technical"
+  },
+  {
+    "text": "A well-designed schema plays a crucial role in query performance.",
+    "target": "plays a crucial role",
+    "genre": "technical"
+  },
+  {
+    "text": "The plugin unlocks the full potential of your editor.",
+    "target": "unlocks the full potential",
+    "genre": "technical"
+  },
+  {
+    "text": "Out of the box, the parser handles nested arrays.",
+    "target": "Out of the box",
+    "genre": "technical"
+  },
+  {
+    "text": "To illustrate this concept, consider a simple counter.",
+    "target": "To illustrate this concept",
+    "genre": "technical"
+  },
+  {
+    "text": "One of the key benefits of this architecture is modularity.",
+    "target": "One of the key benefits",
+    "genre": "technical"
+  },
+  {
+    "text": "The possibilities are endless once you add custom hooks.",
+    "target": "The possibilities are endless",
+    "genre": "technical"
+  },
+  {
+    "text": "This begs the question of how to handle concurrent writes.",
+    "target": "This begs the question",
+    "genre": "technical"
+  },
+  {
+    "text": "Let's take a closer look at the generated SQL.",
+    "target": "Let's take a closer look",
+    "genre": "technical"
+  },
+  {
+    "text": "Keep in mind that the token expires after ten minutes.",
+    "target": "Keep in mind that",
+    "genre": "technical"
+  },
+  {
+    "text": "This powerful tool simplifies dependency management across repositories.",
+    "target": "This powerful tool",
+    "genre": "technical"
+  },
+  {
+    "text": "With just a few lines of code, you can add image recognition.",
+    "target": "With just a few lines of code",
+    "genre": "technical"
+  },
+  {
+    "text": "And there you have it, a working chat server in under an hour.",
+    "target": "And there you have it",
+    "genre": "technical"
+  },
+  {
+    "text": "The debugger pauses when the promise rejects.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The fuse panel sits under the hood beside the battery.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Our integration tests run against a local database.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Use a robust estimator if the sample contains outliers.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The lever arm measures 35 mm from the pivot.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The cable has a copper core and a plastic sheath.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Note the offset printed after each instruction.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Break the file into chunks of 64 KiB.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The endpoint accepts an array of strings.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Docker starts a new container for each job.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The basics package includes three fonts.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "This approach saves one allocation per request.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The guide rail should sit flush with the frame.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The role grants read access to all tables.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "A potential difference of 5 V appears across the terminals.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Lift the printer out of the box by its handles.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Figure 3 illustrates the two possible states.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The key must be exactly 32 bytes long.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "An endless loop here prevents the window from closing.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The client retries a failed write once.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Look at the last two columns of the trace.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The browser keeps the token in memory.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The tool draws 12 amps at full load.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The last few lines of code close the file.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The server listens on port 8080 by default.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "In today's fast-paced world, finding time to cook can be a challenge.",
+    "target": "In today's fast-paced world",
+    "genre": "article"
+  },
+  {
+    "text": "The ever-evolving landscape of education demands a fresh perspective.",
+    "target": "ever-evolving landscape",
+    "genre": "article"
+  },
+  {
+    "text": "The old courthouse stands as a testament to the city's resilience.",
+    "target": "stands as a testament",
+    "genre": "article"
+  },
+  {
+    "text": "The market reflects a rich tapestry of culinary traditions.",
+    "target": "rich tapestry",
+    "genre": "article"
+  },
+  {
+    "text": "Nestled in the heart of the valley, the town draws thousands each summer.",
+    "target": "Nestled in the heart of",
+    "genre": "article"
+  },
+  {
+    "text": "From bustling markets to serene gardens, the city has something for everyone.",
+    "target": "something for everyone",
+    "genre": "article"
+  },
+  {
+    "text": "In the realm of contemporary art, few names inspire such devotion.",
+    "target": "In the realm of",
+    "genre": "article"
+  },
+  {
+    "text": "It is worth noting that several districts declined to participate.",
+    "target": "It is worth noting that",
+    "genre": "article"
+  },
+  {
+    "text": "The importance of sleep cannot be overstated for young athletes.",
+    "target": "cannot be overstated",
+    "genre": "article"
+  },
+  {
+    "text": "The study sheds light on the complex relationship between sleep and memory.",
+    "target": "sheds light on",
+    "genre": "article"
+  },
+  {
+    "text": "These findings underscore the importance of early intervention.",
+    "target": "underscore the importance of",
+    "genre": "article"
+  },
+  {
+    "text": "The decision marks a significant milestone in the region's recovery.",
+    "target": "marks a significant milestone",
+    "genre": "article"
+  },
+  {
+    "text": "The discovery paves the way for a new generation of batteries.",
+    "target": "paves the way for",
+    "genre": "article"
+  },
+  {
+    "text": "Only time will tell whether the experiment succeeds.",
+    "target": "Only time will tell",
+    "genre": "article"
+  },
+  {
+    "text": "In conclusion, urban gardens offer benefits far beyond fresh produce.",
+    "target": "In conclusion",
+    "genre": "article"
+  },
+  {
+    "text": "The policy is a double-edged sword for small retailers.",
+    "target": "double-edged sword",
+    "genre": "article"
+  },
+  {
+    "text": "The festival offers a unique blend of music, food and local history.",
+    "target": "unique blend of",
+    "genre": "article"
+  },
+  {
+    "text": "Look no further than the city's waterfront for proof of its revival.",
+    "target": "Look no further than",
+    "genre": "article"
+  },
+  {
+    "text": "The sheer scale of the challenge is staggering even by national standards.",
+    "target": "The sheer scale of the challenge is staggering",
+    "genre": "article"
+  },
+  {
+    "text": "Amidst the hustle and bustle of downtown, a quiet courtyard awaits.",
+    "target": "Amidst the hustle and bustle",
+    "genre": "article"
+  },
+  {
+    "text": "The rise of remote work has ushered in a new era of flexibility.",
+    "target": "ushered in a new era",
+    "genre": "article"
+  },
+  {
+    "text": "The implications are far-reaching for families across the country.",
+    "target": "The implications are far-reaching",
+    "genre": "article"
+  },
+  {
+    "text": "The debate raises important questions about who owns public space.",
+    "target": "raises important questions",
+    "genre": "article"
+  },
+  {
+    "text": "As we look to the future, the need for cooperation is clear.",
+    "target": "As we look to the future",
+    "genre": "article"
+  },
+  {
+    "text": "The journey is far from over for the country's youngest champion.",
+    "target": "far from over",
+    "genre": "article"
+  },
+  {
+    "text": "The world record fell twice on Saturday.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The exhibition includes six landscapes painted in oils.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The lawyer read the last will and testament aloud.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The tapestry hung in the dining room until 1928.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "Doctors found a small hole in the heart of the newborn.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "Most market stalls sell fruit from nearby farms.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The king divided his realm between his sons.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The clerk noted that two seats were empty.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The agency overstated sales by nearly a third.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "A skylight sheds light on the stairs at noon.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The editor drew an underscore beneath the missing word.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "A worn milestone still marks the road to Bath.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The county paved the last mile of the road in May.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The clock tells time to the nearest second.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The jury reached its conclusion after three hours.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "A double-edged sword lay beside the skeleton.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The roaster sells a blend of beans from three farms.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The hikers could see no further than the next bend.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The scale showed a gain of four pounds.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The dress had a bustle and a long train.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "An usher led the family to the front row.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The ranch stretches to the far reaches of the valley.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "Two parents raised their hands to ask questions.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The children looked out to sea from the pier.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The journey took just over three days.",
+    "target": "",
+    "genre": "article"
+  }
+]

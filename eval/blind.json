@@ -1,0 +1,602 @@
+[
+  {
+    "text": "Hi Dana, I hope this email finds you well.",
+    "target": "I hope this email finds you well",
+    "genre": "email"
+  },
+  {
+    "text": "Hi Dana, I hope you had a good flight.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "I trust this message finds you well.",
+    "target": "I trust this message finds you well",
+    "genre": "email"
+  },
+  {
+    "text": "I trust this message reached the right address.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Our goal is to foster a culture of innovation.",
+    "target": "foster a culture of innovation",
+    "genre": "email"
+  },
+  {
+    "text": "Our goal is to foster two dogs in June.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Together, we can unlock the full potential of your team.",
+    "target": "unlock the full potential",
+    "genre": "email"
+  },
+  {
+    "text": "Together, we can unlock the office by nine.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "I'd like to delve into the intricacies of our digital strategy.",
+    "target": "delve into the intricacies",
+    "genre": "email"
+  },
+  {
+    "text": "I'd like to delve into the old parish records.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Please don't hesitate to reach out if you have any questions.",
+    "target": "don't hesitate to reach out",
+    "genre": "email"
+  },
+  {
+    "text": "Please reach out to Jo about your travel dates.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Let's embark on this exciting journey together!",
+    "target": "embark on this exciting journey",
+    "genre": "email"
+  },
+  {
+    "text": "Let's embark at noon and eat on the boat.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "We're thrilled to announce our latest initiative.",
+    "target": "thrilled to announce",
+    "genre": "email"
+  },
+  {
+    "text": "We're planning to announce the winner on Monday.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "We can take your business to the next level.",
+    "target": "take your business to the next level",
+    "genre": "email"
+  },
+  {
+    "text": "We can take your boxes to the next floor.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Our platform will streamline your workflows and save hours.",
+    "target": "streamline your workflows",
+    "genre": "email"
+  },
+  {
+    "text": "The team will streamline the form by removing page six.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Let's leverage cutting-edge technology to deliver value.",
+    "target": "leverage cutting-edge technology",
+    "genre": "email"
+  },
+  {
+    "text": "Let's use the longer bar for more leverage.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "We look forward to driving meaningful change together.",
+    "target": "driving meaningful change",
+    "genre": "email"
+  },
+  {
+    "text": "We look forward to driving up the coast.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "I'll share actionable insights from our discovery call.",
+    "target": "actionable insights",
+    "genre": "email"
+  },
+  {
+    "text": "I'll share the action items from our discovery call.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Join us as we navigate the complexities of transformation.",
+    "target": "navigate the complexities",
+    "genre": "email"
+  },
+  {
+    "text": "Join us as we navigate the inlet at high tide.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Your feedback is instrumental in shaping our future.",
+    "target": "instrumental in shaping",
+    "genre": "email"
+  },
+  {
+    "text": "Your feedback led us to move the button.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Here's the thing: growth takes patience.",
+    "target": "Here's the thing",
+    "genre": "social"
+  },
+  {
+    "text": "Here's the thing you left by the sink.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Let that sink in for a moment.",
+    "target": "Let that sink in",
+    "genre": "social"
+  },
+  {
+    "text": "Let that sink drain before you turn the tap on.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "It's not just a product, it's a movement.",
+    "target": "It's not just",
+    "genre": "social"
+  },
+  {
+    "text": "It's not just me who heard the siren.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Read that again.",
+    "target": "Read that again",
+    "genre": "social"
+  },
+  {
+    "text": "Can you read that again more slowly?",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "The best part? It's completely free.",
+    "target": "The best part",
+    "genre": "social"
+  },
+  {
+    "text": "The best part of the fish is the cheek.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Here's why it matters.",
+    "target": "Here's why it matters",
+    "genre": "social"
+  },
+  {
+    "text": "Here's why I quit last May.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Hot take: consistency beats talent.",
+    "target": "Hot take",
+    "genre": "social"
+  },
+  {
+    "text": "The pot is hot so take a towel.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Spoiler alert: the answer may surprise you.",
+    "target": "Spoiler alert",
+    "genre": "social"
+  },
+  {
+    "text": "The review includes spoilers for episode four.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "This tool is an absolute game-changer.",
+    "target": "absolute game-changer",
+    "genre": "social"
+  },
+  {
+    "text": "This tool is an absolute pain to clean.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Time to level up your content strategy.",
+    "target": "level up your",
+    "genre": "social"
+  },
+  {
+    "text": "Hold the level up to the shelf.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Let's dive in!",
+    "target": "Let's dive in",
+    "genre": "social"
+  },
+  {
+    "text": "Let's dive in the shallow bay at dawn.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "The future is here, and it's powered by AI.",
+    "target": "The future is here",
+    "genre": "social"
+  },
+  {
+    "text": "The future of the clubhouse is still up for debate.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "It's a win-win for creators and brands alike.",
+    "target": "It's a win-win",
+    "genre": "social"
+  },
+  {
+    "text": "It's a win for Oakland after six straight losses.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Buckle up, because we're about to redefine success.",
+    "target": "Buckle up",
+    "genre": "social"
+  },
+  {
+    "text": "Buckle up before I start the engine.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Our launch is a testament to the power of community.",
+    "target": "a testament to the power",
+    "genre": "social"
+  },
+  {
+    "text": "Her last will and testament was dated June 5.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "In today's rapidly evolving digital landscape, trust is paramount.",
+    "target": "In today's rapidly evolving",
+    "genre": "article"
+  },
+  {
+    "text": "In today's paper, the mayor explains the tax increase.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "In an era where attention is currency, clarity wins.",
+    "target": "In an era where",
+    "genre": "article"
+  },
+  {
+    "text": "In an era of rationing, butter was hard to find.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The city is a vibrant tapestry of cultures.",
+    "target": "vibrant tapestry",
+    "genre": "article"
+  },
+  {
+    "text": "The museum bought a tapestry woven in 1822.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The story reveals a rich tapestry of human experience.",
+    "target": "rich tapestry",
+    "genre": "article"
+  },
+  {
+    "text": "The story follows a rich tapestry merchant in Lyon.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "It plays a pivotal role in shaping the future of work.",
+    "target": "plays a pivotal role",
+    "genre": "article"
+  },
+  {
+    "text": "It was a pivotal vote for the union.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "It is important to note that every journey is unique.",
+    "target": "It is important to note that",
+    "genre": "article"
+  },
+  {
+    "text": "Please note that the ferry stops at dusk.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "At its core, leadership is about connection.",
+    "target": "At its core",
+    "genre": "article"
+  },
+  {
+    "text": "The planet has liquid iron at its core.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "From bustling streets to serene retreats, this island has it all.",
+    "target": "From bustling streets to",
+    "genre": "article"
+  },
+  {
+    "text": "We walked from the street to the pier.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "In the ever-changing landscape of finance, agility is key.",
+    "target": "In the ever-changing landscape",
+    "genre": "article"
+  },
+  {
+    "text": "The changing landscape made the old map useless.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "This is more than just a trend; it's a revolution.",
+    "target": "more than just a",
+    "genre": "article"
+  },
+  {
+    "text": "We need more than just a hammer to fix this.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "In conclusion, the benefits are undeniable.",
+    "target": "In conclusion",
+    "genre": "article"
+  },
+  {
+    "text": "The jury reached its conclusion after lunch.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The findings underscore the importance of adaptability.",
+    "target": "underscore the importance of",
+    "genre": "article"
+  },
+  {
+    "text": "Type an underscore between the two names.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "As we delve deeper into this topic, a pattern emerges.",
+    "target": "As we delve deeper",
+    "genre": "article"
+  },
+  {
+    "text": "As we dug deeper, the soil turned red.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "In the realm of digital marketing, content is king.",
+    "target": "In the realm of",
+    "genre": "article"
+  },
+  {
+    "text": "In the realm of King John, taxes rose.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "Only time will tell how this unfolds.",
+    "target": "Only time will tell",
+    "genre": "article"
+  },
+  {
+    "text": "The clock will tell you when the bread is ready.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "This guide offers a comprehensive overview of deployment.",
+    "target": "comprehensive overview",
+    "genre": "technical"
+  },
+  {
+    "text": "This guide covers deployment on Linux.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Our SDK seamlessly integrates with existing tools.",
+    "target": "seamlessly integrates",
+    "genre": "technical"
+  },
+  {
+    "text": "Our SDK integrates with Git via a hook.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Build robust and scalable applications with ease.",
+    "target": "robust and scalable",
+    "genre": "technical"
+  },
+  {
+    "text": "Build a robust wooden stand for the server.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Let's dive deeper into the world of APIs.",
+    "target": "Let's dive deeper into",
+    "genre": "technical"
+  },
+  {
+    "text": "Let's dive deeper than twelve metres tomorrow.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "This architecture paves the way for smarter automation.",
+    "target": "paves the way for",
+    "genre": "technical"
+  },
+  {
+    "text": "This architecture routes requests through a proxy.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Use this powerful tool to transform your workflow.",
+    "target": "powerful tool",
+    "genre": "technical"
+  },
+  {
+    "text": "Use a power tool to cut the pipe.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Our framework is designed to empower developers.",
+    "target": "designed to empower",
+    "genre": "technical"
+  },
+  {
+    "text": "Our framework is designed to run on ARM.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "This ensures a seamless user experience across platforms.",
+    "target": "seamless user experience",
+    "genre": "technical"
+  },
+  {
+    "text": "This ensures a seamless loop at frame 30.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Whether you're a seasoned developer or just starting out, this guide is for you.",
+    "target": "Whether you're a seasoned",
+    "genre": "technical"
+  },
+  {
+    "text": "Whether you're on a Mac or a PC, press Escape.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The library offers a plethora of customization options.",
+    "target": "plethora of",
+    "genre": "technical"
+  },
+  {
+    "text": "The library offers four ways to set the timeout.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "By harnessing the power of AI, we simplify testing.",
+    "target": "By harnessing the power of",
+    "genre": "technical"
+  },
+  {
+    "text": "By measuring the power of the motor, we found the fault.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "In this comprehensive guide, we'll explore containerization.",
+    "target": "In this comprehensive guide",
+    "genre": "technical"
+  },
+  {
+    "text": "In this guide, we'll install Docker on Debian.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The API bridges the gap between data and decisions.",
+    "target": "bridges the gap between",
+    "genre": "technical"
+  },
+  {
+    "text": "The board bridges the gap between the two rails.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "These tools revolutionize the way we write code.",
+    "target": "revolutionize the way",
+    "genre": "technical"
+  },
+  {
+    "text": "These tools change the way tabs are displayed.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "This section will demystify the complexities of networking.",
+    "target": "demystify the complexities",
+    "genre": "technical"
+  },
+  {
+    "text": "This section lists the ports used by the router.",
+    "target": "",
+    "genre": "technical"
+  }
+]

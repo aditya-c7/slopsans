@@ -1,0 +1,113 @@
+{
+  "test_pairs": 1850,
+  "max_error": 0,
+  "disagreements": 0,
+  "v2_exact_matches": 3700,
+  "by_domain": {
+    "pooled": {
+      "pairs": 1850,
+      "SlopSans": {
+        "human_flags": 846,
+        "ai_flags": 1734,
+        "auc": 0.8303,
+        "recall_at_1pct": 0.09675675675675675
+      },
+      "EcoGPT": {
+        "human_flags": 656,
+        "ai_flags": 1808,
+        "auc": 0.9683,
+        "recall_at_1pct": 0.6102702702702703
+      }
+    },
+    "HC3": {
+      "pairs": 500,
+      "SlopSans": {
+        "human_flags": 65,
+        "ai_flags": 482,
+        "auc": 0.9756,
+        "recall_at_1pct": 0.588
+      },
+      "EcoGPT": {
+        "human_flags": 12,
+        "ai_flags": 500,
+        "auc": 1.0,
+        "recall_at_1pct": 0.998
+      }
+    },
+    "science": {
+      "pairs": 590,
+      "SlopSans": {
+        "human_flags": 570,
+        "ai_flags": 587,
+        "auc": 0.6833,
+        "recall_at_1pct": 0.020338983050847456
+      },
+      "EcoGPT": {
+        "human_flags": 453,
+        "ai_flags": 590,
+        "auc": 0.9986,
+        "recall_at_1pct": 0.9779661016949153
+      }
+    },
+    "cnn": {
+      "pairs": 200,
+      "SlopSans": {
+        "human_flags": 9,
+        "ai_flags": 137,
+        "auc": 0.9174,
+        "recall_at_1pct": 0.405
+      },
+      "EcoGPT": {
+        "human_flags": 0,
+        "ai_flags": 162,
+        "auc": 0.9624,
+        "recall_at_1pct": 0.865
+      }
+    },
+    "dialogsum": {
+      "pairs": 162,
+      "SlopSans": {
+        "human_flags": 28,
+        "ai_flags": 142,
+        "auc": 0.9481,
+        "recall_at_1pct": 0.4876543209876543
+      },
+      "EcoGPT": {
+        "human_flags": 123,
+        "ai_flags": 161,
+        "auc": 0.9727,
+        "recall_at_1pct": 0.6666666666666666
+      }
+    },
+    "imdb": {
+      "pairs": 198,
+      "SlopSans": {
+        "human_flags": 26,
+        "ai_flags": 194,
+        "auc": 0.9883,
+        "recall_at_1pct": 0.8181818181818182
+      },
+      "EcoGPT": {
+        "human_flags": 1,
+        "ai_flags": 196,
+        "auc": 0.9998,
+        "recall_at_1pct": 0.9949494949494949
+      }
+    },
+    "pubmed": {
+      "pairs": 200,
+      "SlopSans": {
+        "human_flags": 148,
+        "ai_flags": 192,
+        "auc": 0.8424,
+        "recall_at_1pct": 0.41
+      },
+      "EcoGPT": {
+        "human_flags": 67,
+        "ai_flags": 199,
+        "auc": 0.9936,
+        "recall_at_1pct": 0.96
+      }
+    }
+  }
+}

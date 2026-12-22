@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slop Sans — Try the font</title>
+<style>
+@font-face{font-family:Slop;src:url(SlopSans.woff2)}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:clamp(24px,6vw,76px) 6vw;max-width:1200px;background:#f7f7fa;color:#191917;font:16px/1.5 Arial,sans-serif}
+header,nav,footer,label,a{display:flex;align-items:center}
+header,nav,footer{justify-content:space-between;gap:12px}
+h1{margin:0;font-size:clamp(32px,6vw,76px);line-height:1;letter-spacing:-.075em}
+h1 span{text-decoration:underline wavy #fa2b40 .055em;text-underline-offset:.07em;text-decoration-skip-ink:none}
+a{color:inherit;text-decoration:none;gap:9px}
+header a{padding:12px 20px;background:#1f53ef;color:white;border-radius:36px;font-size:15px}
+header a:hover{background:#133496}
+p{margin:28px 0 45px;color:#595853;font-size:clamp(16px,2vw,20px);letter-spacing:-.025em}
+main{background:white;padding:clamp(19px,4vw,50px);box-shadow:0 4px 26px #40392608,0 1px 4px #3026070a;border-radius:18px}
+nav{flex-wrap:wrap}
+button,label,footer{font:14px Arial,sans-serif;color:#5c5a54}
+button,label{cursor:pointer}
+button{background:transparent;border:0;padding:9px 14px;border-radius:22px}
+button:hover{background:#f6f5f2}
+button[aria-pressed=true]{background:#eeede9;color:#191917}
+label{gap:8px}
+input{appearance:none;width:34px;height:20px;margin:0;border-radius:16px;background:#aaa;cursor:pointer;padding:3px}
+input:before{display:block;content:'';width:14px;height:14px;background:white;border-radius:50%}
+input:checked{background:#ed3625}
+input:checked:before{transform:translateX(14px)}
+#editor{font:clamp(26px,3.6vw,44px)/1.43 Slop,sans-serif;min-height:7.15em;margin:36px 0 24px;overflow-wrap:anywhere;white-space:pre-wrap;caret-color:#ed3625;outline:0}
+#editor:empty:before{content:attr(data-hint);color:#aaa}
+main:has(input:not(:checked)) #editor{font-feature-settings:"calt" 0}
+footer{line-height:1.5;flex-wrap:wrap}
+select{font:inherit;color:#191917;border:1px solid #dddcd8;border-radius:8px;padding:6px;background:white}
+small{display:block;color:#5c5a54;margin-top:8px}
+small a{display:inline;text-decoration:underline;text-underline-offset:3px}
+footer button{padding-right:0;white-space:nowrap}
+body>footer{margin-top:22px}
+footer a{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:600px){header a{padding:9px 13px;font-size:13px}p{margin:20px 0 25px}button{padding:8px 9px}nav{gap:16px}#editor{margin:22px 0}footer,button,label{font-size:13px}body>footer{align-items:flex-start}footer a{white-space:nowrap}}
+details{margin:28px 0 12px}
+summary{width:fit-content;cursor:pointer;color:#1746c7;font-weight:600}
+video{display:block;margin:18px 0 6px;width:100%;aspect-ratio:16/9;background:#12111b;border-radius:16px}
+#editor:focus-visible{outline:2px solid #1f53ef;outline-offset:6px;border-radius:5px}
+@media(max-width:450px){body{padding:24px 4vw}#examples{display:flex;flex-wrap:wrap}#examples button{padding:8px}h1{font-size:29px}}
+</style>
+<header><h1><span>Slop</span> Sans</h1><a href="SlopSans.ttf" download><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 1v10m-4-4 4 4 4-4M1 11v4h14v-4"/></svg>Download TTF</a></header>
+<p>A font that underlines AI clichés as you type. Try editing the note below.</p>
+<main>
+<nav><div id="examples"><button>Note</button><button>Email</button><button>Social</button><button>Tech</button></div>
+<label><input type="checkbox" checked>Underlines</label></nav>
+<div id="editor" contenteditable="plaintext-only" role="textbox" aria-label="Try Slop Sans" aria-multiline="true" spellcheck="false" data-hint="Type or paste your text here…"></div>
+<footer><label>Score with <select id="model"><option value="font">Font</option><option value="combined">Font + local classifier</option><option value="conservative">Font · conservative</option><option value="neural">MiniLM · separate model</option></select></label><output aria-live="polite">Paste 45+ words for a style check.</output><button id="erase">Clear text</button></footer>
+</main>
+<footer><span>Style cues can’t prove authorship. <span id="risk"></span></span><a href="SlopSans.woff2" download>Get WOFF2</a></footer>
+<small>Distilled from <a href="https://huggingface.co/ecogpt/dualdet-v3-9b">DualDet-v3-9B</a> by <a href="https://ecogpt.com">EcoGPT</a>. All scorers run offline. Only the font controls underlines.</small>
+<details id="film">
+<summary>Watch Spare Key · 1:14</summary>
+<video controls playsinline preload="none" poster="poster.jpg" aria-label="Spare Key, a Slop Sans demo">
+<source src="Spare-Key.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="Spare-Key.vtt">
+</video>
+<small>Fictional example with synthetic narration. <a href="Spare-Key.vtt" download>Download captions</a></small>
+</details>
+<script src="combined.js"></script>
+<script>
+const samples = [
+  "Dear Dad,\nI want to express my heartfelt gratitude for your unwavering support.",
+  "Hi Sam,\nI hope this email finds you well. I’m reaching out to explore potential synergies between our teams.",
+  "Here’s the thing.\nWe shipped in two days with a team of three. Let that sink in.",
+  "In this guide, we’ll explore how to build a REST API. A REST API is a powerful tool that allows different applications to communicate with each other. By leveraging the power of HTTP, developers can connect an inventory database to a store, send order updates, and keep customer records in sync."
+]
+const box = document.querySelector('#editor')
+const buttons = [...document.querySelectorAll('#examples button')]
+const meter = document.createElement('span')
+meter.style.cssText = "position:fixed;top:0;left:0;visibility:hidden;white-space:pre;font:2048px/1 Slop;font-kerning:none;pointer-events:none"
+document.body.append(meter)
+function cleanPassage(input) {
+  return input.trim().split(/\s+/,160).join(' ').replaceAll('’', "'").replaceAll('\\n',' ').replace(/[0-9]+/g,'0').replace(/[^a-zA-Z0 ,.'?!:;-]+/g,' ').replace(/ +/g,' ').trim()
+}
+const fontCutoff = -180
+const conservativeCutoff = 2389
+function scoreDocument(text, feature='ss01') {
+  text = ' ' + text + ' '
+  meter.textContent = text
+  meter.style.fontFeatureSettings = '"calt" 0,"ss01" 0'
+  const base = meter.getBoundingClientRect().width
+  meter.style.fontFeatureSettings = `"calt" 0,"${feature}" 1`
+  const delta = meter.getBoundingClientRect().width - base
+  meter.textContent = ""
+  return delta
+}
+function combinedScore(text) {
+  const features = [scoreDocument(text,'ss02'),scoreDocument(text),text.length,text.split(' ').length]
+  let value = bias
+  for (let node of trees) {
+    while (Array.isArray(node)) node = node[features[node[0]] <= node[1] ? 2 : 3]
+    value += node
+  }
+  return Math.min(1,Math.max(0,value))
+}
+const result = document.querySelector('output')
+const model = document.querySelector('#model')
+let pending, loading, revision = 0
+function passage(input) {
+  return input.trim().split(/\s+/,160).join(' ')
+}
+function loadNetwork() {
+  return loading ||= new Promise((resolve,reject)=>{
+    const script = document.createElement('script')
+    script.onload = resolve
+    script.onerror = reject
+    script.src = 'neural.js'
+    document.head.append(script)
+  })
+}
+const humanFlags = {font: 846, conservative: 62, combined: 831, neural: 993}
+function showRisk() {
+  const rate = Math.round(1000 * humanFlags[model.value] / 1850) / 10
+  document.querySelector('#risk').textContent = 'This mode flagged ' + rate + '% of human passages in our English benchmark.'
+}
+model.onchange = () => { showRisk(); updateScore() }
+showRisk()
+function updateScore() {
+  const current = ++revision
+  clearTimeout(pending)
+  pending = setTimeout(async () => {
+    await document.fonts.ready
+    if (current !== revision) return
+    const words = box.innerText.trim().split(/\s+/,161)
+    if (words.length < 45) {
+      result.textContent = 'Paste 45+ words for a style check.'
+      return
+    }
+    const suffix = words.length > 160 ? ' · first 160 words' : ''
+    if (model.value === 'neural') {
+      const sample = passage(box.innerText)
+      result.textContent = 'Checking locally…'
+      try {
+        await loadNetwork()
+        if (current !== revision) return
+        const probability = await neuralScore(sample)
+        if (current === revision) result.textContent = (probability >= 0.5 ? 'Strong AI-style signal' : 'No strong AI-style signal') + suffix
+      } catch {
+        if (current === revision) result.textContent = 'MiniLM unavailable. Choose Font or check neural.js.'
+      }
+      return
+    }
+    const text = cleanPassage(box.innerText)
+    if (text.length > 8000 || text.split(' ').length < 40 || !document.fonts.check('16px Slop') || scoreDocument('the') === 0) {
+      result.textContent = 'Style check unavailable for this passage.'
+      return
+    }
+    if (model.value === 'combined') {
+      if (typeof trees === 'undefined') {
+        result.textContent = 'Combined score unavailable. Check combined.js.'
+        return
+      }
+      result.textContent = (combinedScore(text) >= 0.5 ? 'Strong AI-style signal' : 'No strong AI-style signal') + suffix
+      return
+    }
+    const conservative = model.value === 'conservative'
+    const score = scoreDocument(text, conservative ? 'ss02' : 'ss01')
+    const label = score >= (conservative ? conservativeCutoff : fontCutoff) ? 'Strong AI-style signal' : 'No strong AI-style signal'
+    result.textContent = (conservative ? 'Conservative · ' : '') + label + suffix
+  }, 150)
+}
+function select(index) {
+  updateScore()
+  buttons.forEach((button,i)=>button.setAttribute('aria-pressed',i===index))
+}
+buttons.forEach((button,i)=>button.onclick=()=>{box.textContent=samples[i];select(i)})
+box.oninput=()=>select(-1)
+document.querySelector('#erase').onclick=()=>{box.textContent='';select(-1);box.focus()}
+buttons[0].click()
+const film = document.querySelector('#film')
+const movie = film.querySelector('video')
+film.ontoggle = () => {
+  if (film.open) movie.preload = 'metadata'
+  else movie.pause()
+}
+function showFilm() {
+  if (location.hash === '#film') {
+    film.open = true
+    requestAnimationFrame(() => film.scrollIntoView())
+  }
+}
+window.addEventListener('hashchange', showFilm)
+showFilm()
+</script>
+</html>

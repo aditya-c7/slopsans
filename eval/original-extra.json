@@ -1,0 +1,1808 @@
+{
+  "sha256": "ebc5f22c272500274788833a04e40b152a767f074192f090bcf509fbb8c37b13",
+  "misses": [],
+  "extra": [
+    {
+      "text": "I hope this note finds you well and rested after the long weekend.",
+      "target": "I hope this note finds you well",
+      "genre": "email",
+      "rendered": "I [hope this note finds you well] and rested after the long weekend.",
+      "partial": true,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I wanted to express my sincere gratitude for your help last night.",
+      "target": "express my sincere gratitude",
+      "genre": "email",
+      "rendered": "[I wanted to express my sincere gratitude] for your help last night.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "I’m writing to express my interest in the analyst position.",
+      "target": "express my interest",
+      "genre": "email",
+      "rendered": "[I’m writing to express my interest] in the analyst position.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "I was particularly impressed by your work on the Chicago project.",
+      "target": "particularly impressed by",
+      "genre": "email",
+      "rendered": "I was particularly impressed by your work on the Chicago project.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I believe my experience aligns perfectly with your team’s goals.",
+      "target": "aligns perfectly with",
+      "genre": "email",
+      "rendered": "I believe my experience [aligns perfectly with] your team’s goals.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "I’d welcome the opportunity to discuss my application further.",
+      "target": "welcome the opportunity",
+      "genre": "email",
+      "rendered": "I’d [welcome the opportunity to discuss] my application further.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "I’m delighted to announce that our Denver office is now open.",
+      "target": "delighted to announce",
+      "genre": "email",
+      "rendered": "[I’m delighted to announce] that our Denver office is now open.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "This milestone wouldn’t have been possible without your support.",
+      "target": "wouldn’t have been possible without",
+      "genre": "email",
+      "rendered": "This milestone wouldn’t have been possible without your support.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Thank you for your tireless efforts over the past quarter.",
+      "target": "tireless efforts",
+      "genre": "email",
+      "rendered": "Thank you for your [tireless efforts] over the past quarter.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "Your dedication and hard work have made a real difference.",
+      "target": "dedication and hard work",
+      "genre": "email",
+      "rendered": "Your dedication and hard work have made a real difference.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I’d love to explore how we can help your team grow.",
+      "target": "explore how we can",
+      "genre": "email",
+      "rendered": "I’d love to explore how we can help your team grow.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "We help small businesses drive meaningful results through email marketing.",
+      "target": "drive meaningful results",
+      "genre": "email",
+      "rendered": "We help small businesses drive meaningful results through email marketing.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Our team is committed to providing exceptional service.",
+      "target": "committed to providing",
+      "genre": "email",
+      "rendered": "Our team is [committed to providing exceptional] service.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "We can build a plan tailored to your specific needs.",
+      "target": "tailored to your specific needs",
+      "genre": "email",
+      "rendered": "We can build a plan tailored to your specific needs.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Let's discuss how we can bring your vision to life.",
+      "target": "bring your vision to life",
+      "genre": "email",
+      "rendered": "Let's discuss how we can bring your vision to life.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I’m excited about the possibility of working together.",
+      "target": "possibility of working together",
+      "genre": "email",
+      "rendered": "[I’m excited about the possibility] of working together.",
+      "partial": true,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Could you share your availability at your earliest convenience?",
+      "target": "at your earliest convenience",
+      "genre": "email",
+      "rendered": "Could you share your availability [at your earliest convenience]?",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "Please feel free to reach out if anything comes up.",
+      "target": "feel free to reach out",
+      "genre": "email",
+      "rendered": "[Please feel free to reach out] if anything comes up.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "Should you have any questions, my team is here to help.",
+      "target": "Should you have any questions",
+      "genre": "email",
+      "rendered": "[Should you have any questions], my team is here to help.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "I’m more than happy to provide additional information.",
+      "target": "more than happy to",
+      "genre": "email",
+      "rendered": "I’m more than happy to provide additional information.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "We sincerely apologize for any inconvenience caused by the outage.",
+      "target": "sincerely apologize for any inconvenience",
+      "genre": "email",
+      "rendered": "[We sincerely apologize] for any inconvenience caused by the outage.",
+      "partial": true,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Rest assured, our team is working on a fix.",
+      "target": "Rest assured",
+      "genre": "email",
+      "rendered": "[Rest assured], our team is working on a fix.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "Thank you for your prompt attention to this matter.",
+      "target": "prompt attention to this matter",
+      "genre": "email",
+      "rendered": "[Thank you for your prompt attention] to this matter.",
+      "partial": true,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "We look forward to continuing our partnership next year.",
+      "target": "look forward to continuing",
+      "genre": "email",
+      "rendered": "[We look forward to continuing] our partnership next year.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "Wishing you continued success in your new role.",
+      "target": "continued success",
+      "genre": "email",
+      "rendered": "[Wishing you continued success] in your new role.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "Hope the move went well on Saturday.",
+      "target": "",
+      "genre": "email",
+      "rendered": "Hope the move went well on Saturday.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I owe you dinner for staying late yesterday.",
+      "target": "",
+      "genre": "email",
+      "rendered": "I owe you dinner for staying late yesterday.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The interest on the loan is due Friday.",
+      "target": "",
+      "genre": "email",
+      "rendered": "The interest on the loan is due Friday.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The kids were impressed by the size of the plane.",
+      "target": "",
+      "genre": "email",
+      "rendered": "The kids were impressed by the size of the plane.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The top of the logo aligns with the first line of text.",
+      "target": "",
+      "genre": "email",
+      "rendered": "The top of the logo aligns with the first line of text.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "You’re welcome to use my office while I’m away.",
+      "target": "",
+      "genre": "email",
+      "rendered": "You’re welcome to use my office while I’m away.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Denver opens at nine tomorrow.",
+      "target": "",
+      "genre": "email",
+      "rendered": "Denver opens at nine tomorrow.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I wouldn't have made the train without that ride.",
+      "target": "",
+      "genre": "email",
+      "rendered": "I wouldn't have made the train without that ride.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Did the tires arrive at the shop yet?",
+      "target": "",
+      "genre": "email",
+      "rendered": "Did the tires arrive at the shop yet?",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The dedication goes on the page after the title.",
+      "target": "",
+      "genre": "email",
+      "rendered": "The dedication goes on the page after the title.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Can we explore the old town before the conference?",
+      "target": "",
+      "genre": "email",
+      "rendered": "Can we explore the old town before the conference?",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Are you able to drive us back from the client meeting?",
+      "target": "",
+      "genre": "email",
+      "rendered": "Are you able to drive us back from the client meeting?",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "We’ve already committed half the budget to this project.",
+      "target": "",
+      "genre": "email",
+      "rendered": "We’ve already committed half the budget to this project.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Do we need to get our suits tailored before the wedding?",
+      "target": "",
+      "genre": "email",
+      "rendered": "Do we need to get our suits tailored before the wedding?",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Could you bring your laptop to class tomorrow?",
+      "target": "",
+      "genre": "email",
+      "rendered": "Could you bring your laptop to class tomorrow?",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I miss working together on the night shift.",
+      "target": "",
+      "genre": "email",
+      "rendered": "I miss working together on the night shift.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "What’s the earliest train you can catch?",
+      "target": "",
+      "genre": "email",
+      "rendered": "What’s the earliest train you can catch?",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Feel free to take the rest of the pie home.",
+      "target": "",
+      "genre": "email",
+      "rendered": "Feel free to take the rest of the pie home.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Do you have any questions for tomorrow’s panel?",
+      "target": "",
+      "genre": "email",
+      "rendered": "Do you have any questions for tomorrow’s panel?",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I’m happy to pick up the extra chairs.",
+      "target": "",
+      "genre": "email",
+      "rendered": "I’m happy to pick up the extra chairs.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Sorry about the delay on the refund.",
+      "target": "",
+      "genre": "email",
+      "rendered": "Sorry about the delay on the refund.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Try to get some rest before the morning shift.",
+      "target": "",
+      "genre": "email",
+      "rendered": "Try to get some rest before the morning shift.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The prompt should appear after you click Save.",
+      "target": "",
+      "genre": "email",
+      "rendered": "The prompt should appear after you click Save.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I look forward to lunch on Friday.",
+      "target": "",
+      "genre": "email",
+      "rendered": "I look forward to lunch on Friday.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Good luck with the new job in Reno.",
+      "target": "",
+      "genre": "email",
+      "rendered": "Good luck with the new job in Reno.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Here’s the truth about going viral.",
+      "target": "Here’s the truth",
+      "genre": "social",
+      "rendered": "[Here’s the truth] about going viral.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "This might ruffle some feathers, but your brand doesn’t need a podcast.",
+      "target": "ruffle some feathers",
+      "genre": "social",
+      "rendered": "This might ruffle some feathers, but your brand doesn’t need a podcast.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Here’s what nobody tells you about quitting your job.",
+      "target": "nobody tells you",
+      "genre": "social",
+      "rendered": "[Here’s what nobody tells you] about quitting your job.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "Let me be clear, followers don’t pay the bills.",
+      "target": "Let me be clear",
+      "genre": "social",
+      "rendered": "[Let me be clear], followers don’t pay the bills.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "The hard truth is that no one is coming to save you.",
+      "target": "The hard truth",
+      "genre": "social",
+      "rendered": "[The hard truth] is that no one is coming to save you.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "Let’s talk about burnout for a second.",
+      "target": "Let’s talk about",
+      "genre": "social",
+      "rendered": "[Let’s talk about] burnout for a second.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "A friendly reminder that rest is productive too.",
+      "target": "friendly reminder",
+      "genre": "social",
+      "rendered": "A [friendly reminder] that rest is productive too.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "In case you needed to hear this, you’re doing better than you think.",
+      "target": "In case you needed to hear this",
+      "genre": "social",
+      "rendered": "In case you needed to hear this, you’re doing better than you think.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Progress over perfection has been my mantra this year.",
+      "target": "Progress over perfection",
+      "genre": "social",
+      "rendered": "[Progress over perfection] has been my mantra this year.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "Trust the process even when the numbers aren’t moving.",
+      "target": "Trust the process",
+      "genre": "social",
+      "rendered": "[Trust the process] even when the numbers aren’t moving.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "It's a marathon, not a sprint.",
+      "target": "It's a marathon, not a sprint",
+      "genre": "social",
+      "rendered": "It's a marathon, not a sprint.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Done is better than perfect when you’re shipping your first product.",
+      "target": "Done is better than perfect",
+      "genre": "social",
+      "rendered": "Done is better than perfect when you’re shipping your first product.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "This one change completely changed the way I plan my week.",
+      "target": "completely changed the way",
+      "genre": "social",
+      "rendered": "This one change completely changed the way I plan my week.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "These shortcuts are an absolute game-changer for creators.",
+      "target": "an absolute game-changer",
+      "genre": "social",
+      "rendered": "These shortcuts are [an absolute game-changer] for creators.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "I wish I knew this before I hired my first employee.",
+      "target": "I wish I knew this",
+      "genre": "social",
+      "rendered": "I wish I knew this before I hired my first employee.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Steal my exact system for landing new clients.",
+      "target": "Steal my",
+      "genre": "social",
+      "rendered": "Steal my exact system for landing new clients.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Save this post for your next trip to Japan.",
+      "target": "Save this post",
+      "genre": "social",
+      "rendered": "[Save this post] for your next trip to Japan.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "The result? We doubled sales in a month.",
+      "target": "The result",
+      "genre": "social",
+      "rendered": "[The result?] We doubled sales in a month.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "But here’s the catch, you have to show up every day.",
+      "target": "But here’s the catch",
+      "genre": "social",
+      "rendered": "But [here’s the catch], you have to show up every day.",
+      "partial": true,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "And guess what? It actually worked.",
+      "target": "And guess what",
+      "genre": "social",
+      "rendered": "[And guess what?] It actually worked.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "Sound familiar? You open your laptop and immediately feel behind.",
+      "target": "Sound familiar",
+      "genre": "social",
+      "rendered": "[Sound familiar]? You open your laptop and immediately feel behind.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "The real magic happens when you stop chasing likes.",
+      "target": "The real magic happens",
+      "genre": "social",
+      "rendered": "The real magic happens when you stop chasing likes.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I’m incredibly excited to announce my next chapter as a founder.",
+      "target": "incredibly excited to announce",
+      "genre": "social",
+      "rendered": "[I’m incredibly excited to announce] my next chapter as a founder.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "What a journey these last six months have been!",
+      "target": "What a journey",
+      "genre": "social",
+      "rendered": "[What a journey] these last six months have been!",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "Who’s ready to take things to the next level this summer?",
+      "target": "take things to the next level",
+      "genre": "social",
+      "rendered": "Who’s ready to take things to the next level this summer?",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I finally told my parents the truth about the car.",
+      "target": "",
+      "genre": "social",
+      "rendered": "I finally told my parents the truth about the car.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The wind ruffled the feathers on the back of the bird’s head.",
+      "target": "",
+      "genre": "social",
+      "rendered": "The wind ruffled the feathers on the back of the bird’s head.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Nobody told me the venue was cash only.",
+      "target": "",
+      "genre": "social",
+      "rendered": "Nobody told me the venue was cash only.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Can someone clear the snow off the front steps?",
+      "target": "",
+      "genre": "social",
+      "rendered": "Can someone clear the snow off the front steps?",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "That was a hard movie to watch with my dad.",
+      "target": "",
+      "genre": "social",
+      "rendered": "That was a hard movie to watch with my dad.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "We talked about the game until two in the morning.",
+      "target": "",
+      "genre": "social",
+      "rendered": "We talked about the game until two in the morning.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I set a reminder to water the basil.",
+      "target": "",
+      "genre": "social",
+      "rendered": "I set a reminder to water the basil.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I needed to hear the last song twice.",
+      "target": "",
+      "genre": "social",
+      "rendered": "I needed to hear the last song twice.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "My progress stalled after the third lesson.",
+      "target": "",
+      "genre": "social",
+      "rendered": "My progress stalled after the third lesson.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I trust my dentist more than my insurance company.",
+      "target": "",
+      "genre": "social",
+      "rendered": "I trust my dentist more than my insurance company.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I signed up for a marathon in April.",
+      "target": "",
+      "genre": "social",
+      "rendered": "I signed up for a marathon in April.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The cake came out better than the one I made last year.",
+      "target": "",
+      "genre": "social",
+      "rendered": "The cake came out better than the one I made last year.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "They changed the way you buy tickets again.",
+      "target": "",
+      "genre": "social",
+      "rendered": "They changed the way you buy tickets again.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I bought that game for my brother last Christmas.",
+      "target": "",
+      "genre": "social",
+      "rendered": "I bought that game for my brother last Christmas.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I wish I knew where I left my headphones.",
+      "target": "",
+      "genre": "social",
+      "rendered": "I wish I knew where I left my headphones.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Someone tried to steal my bike outside the library.",
+      "target": "",
+      "genre": "social",
+      "rendered": "Someone tried to steal my bike outside the library.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "I forgot to save the post with the soup recipe.",
+      "target": "",
+      "genre": "social",
+      "rendered": "I forgot to save the post with the soup recipe.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The test result came back this morning.",
+      "target": "",
+      "genre": "social",
+      "rendered": "The test result came back this morning.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Did anyone catch the score before halftime?",
+      "target": "",
+      "genre": "social",
+      "rendered": "Did anyone catch the score before halftime?",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Guess what I found in the attic today!",
+      "target": "",
+      "genre": "social",
+      "rendered": "Guess what I found in the attic today!",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Does that guitar sound familiar to anyone else?",
+      "target": "",
+      "genre": "social",
+      "rendered": "Does that guitar [sound familiar] to anyone else?",
+      "partial": false,
+      "hit": false,
+      "false_alarm": true
+    },
+    {
+      "text": "The kids figured out the magic trick before I did.",
+      "target": "",
+      "genre": "social",
+      "rendered": "The kids figured out the magic trick before I did.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The next chapter is only four pages long.",
+      "target": "",
+      "genre": "social",
+      "rendered": "The next chapter is only four pages long.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Our journey home took fourteen hours.",
+      "target": "",
+      "genre": "social",
+      "rendered": "Our journey home took fourteen hours.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "They moved the bar up a level for the final round.",
+      "target": "",
+      "genre": "social",
+      "rendered": "They moved the bar up a level for the final round.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Before we dive in, make sure you have Node installed.",
+      "target": "Before we dive in",
+      "genre": "technical",
+      "rendered": "[Before we dive in], make sure you have Node installed.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "Let's take a deep dive into the internals of React.",
+      "target": "take a deep dive",
+      "genre": "technical",
+      "rendered": "[Let's take a deep dive] into the internals of React.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "First things first, we need a clean environment.",
+      "target": "First things first",
+      "genre": "technical",
+      "rendered": "First things first, we need a clean environment.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Without further ado, let’s write some code.",
+      "target": "Without further ado",
+      "genre": "technical",
+      "rendered": "[Without further ado], let’s write some code.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "In this step-by-step guide, you’ll build a simple chat app.",
+      "target": "step-by-step guide",
+      "genre": "technical",
+      "rendered": "In this [step-by-step guide], you’ll build a simple chat app.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "By the end of this tutorial, you’ll have a working dashboard.",
+      "target": "By the end of this tutorial",
+      "genre": "technical",
+      "rendered": "[By the end of this] tutorial, you’ll have a working dashboard.",
+      "partial": true,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Let’s unpack what’s happening in this function.",
+      "target": "unpack what’s happening",
+      "genre": "technical",
+      "rendered": "[Let’s unpack] what’s happening in this function.",
+      "partial": true,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Here’s a quick breakdown of the available flags.",
+      "target": "quick breakdown",
+      "genre": "technical",
+      "rendered": "Here’s a quick breakdown of the available flags.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The key takeaway is that writes are asynchronous.",
+      "target": "The key takeaway",
+      "genre": "technical",
+      "rendered": "The key takeaway is that writes are asynchronous.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "One thing to keep in mind is that retries can duplicate messages.",
+      "target": "One thing to keep in mind",
+      "genre": "technical",
+      "rendered": "One thing to keep in mind is that retries can duplicate messages.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "It’s crucial to understand how the browser handles cookies.",
+      "target": "crucial to understand",
+      "genre": "technical",
+      "rendered": "[It’s crucial to understand] how the browser handles cookies.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "As a rule of thumb, keep your functions short.",
+      "target": "As a rule of thumb",
+      "genre": "technical",
+      "rendered": "As a rule of thumb, keep your functions short.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "A good error message can make all the difference when debugging.",
+      "target": "make all the difference",
+      "genre": "technical",
+      "rendered": "A good error message can make all the difference when debugging.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "This helper does the heavy lifting for you.",
+      "target": "the heavy lifting",
+      "genre": "technical",
+      "rendered": "This helper does [the heavy lifting] for you.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "Think of it as a traffic cop for your requests.",
+      "target": "Think of it as",
+      "genre": "technical",
+      "rendered": "Think of it as a traffic cop for your requests.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "This is a powerful tool for managing dependencies.",
+      "target": "powerful tool for",
+      "genre": "technical",
+      "rendered": "This [is a powerful tool] for managing dependencies.",
+      "partial": true,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The package works out of the box with most frameworks.",
+      "target": "out of the box",
+      "genre": "technical",
+      "rendered": "The package [works out of the box] with most frameworks.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "The new API makes it easier than ever to add search.",
+      "target": "easier than ever",
+      "genre": "technical",
+      "rendered": "The new API makes it easier than ever to add search.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "This gives us a solid foundation for building more complex features.",
+      "target": "a solid foundation for",
+      "genre": "technical",
+      "rendered": "This gives us a solid foundation for building more complex features.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The client is designed to handle errors gracefully.",
+      "target": "handle errors gracefully",
+      "genre": "technical",
+      "rendered": "The client is designed to handle errors gracefully.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The library makes it a breeze to build interactive charts.",
+      "target": "a breeze to",
+      "genre": "technical",
+      "rendered": "The library makes it a breeze to build interactive charts.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "This pattern strikes a balance between performance and readability.",
+      "target": "strikes a balance between",
+      "genre": "technical",
+      "rendered": "This pattern strikes a balance between performance and readability.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The possibilities are endless once you master these basics.",
+      "target": "The possibilities are endless",
+      "genre": "technical",
+      "rendered": "[The possibilities are endless] once you master these basics.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "Let’s put it all together in a small example.",
+      "target": "put it all together",
+      "genre": "technical",
+      "rendered": "[Let’s put it all together] in a small example.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "To sum up, the change reduces memory usage and improves latency.",
+      "target": "To sum up",
+      "genre": "technical",
+      "rendered": "[To sum up], the change reduces memory usage and improves latency.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "The sensor records the water temperature before each dive.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The sensor records the water temperature before each dive.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The depth limit applies to every nested object.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The depth limit applies to every nested object.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The first request takes about two seconds.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The first request takes about two seconds.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Write the response to a temporary file.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "Write the response to a temporary file.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The guide rails keep the print head straight.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The guide rails keep the print head straight.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The example at the end of the chapter uses SQLite.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The example at the end of the chapter uses SQLite.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Unpack the archive in your project directory.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "Unpack the archive in your project directory.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The report includes a breakdown by browser version.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The report includes a breakdown by browser version.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Press the return key to accept the default.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "Press the return key to accept the default.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Keep the original file until the upload finishes.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "Keep the original file until the upload finishes.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The browser deletes expired cookies automatically.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The browser deletes expired cookies automatically.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The slider thumb turns blue when selected.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The slider thumb turns blue when selected.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The difference between the two timestamps is 42 milliseconds.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The difference between the two timestamps is 42 milliseconds.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The lift stops if the load is too heavy.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The lift stops if the load is too heavy.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The proxy sends incoming requests to port 8080.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The proxy sends incoming requests to port 8080.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Use the crop tool to remove the border.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "Use the crop tool to remove the border.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Take the adapter out of the box before plugging it in.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "Take the adapter out of the box before plugging it in.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The new labels are easier to read on small screens.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The new labels are easier to read on small screens.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The foundation released its first compiler in 2012.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The foundation released its first compiler in 2012.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The server returns a list of errors with line numbers.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The server returns a list of errors with line numbers.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "A fan keeps the enclosure below 40 degrees.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "A fan keeps the enclosure below 40 degrees.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The balance between the left and right channels is adjustable.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The balance between the left and right channels is adjustable.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The loop runs until the queue is empty.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The loop runs until the queue is empty.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Put the two files in the same folder.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "Put the two files in the same folder.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The query returns the sum of all payments for March.",
+      "target": "",
+      "genre": "technical",
+      "rendered": "The query returns the sum of all payments for March.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "In today’s digital age, privacy has become a growing concern.",
+      "target": "In today’s digital age",
+      "genre": "article",
+      "rendered": "[In today’s digital age], privacy has become a growing concern.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "In a world where time is money, convenience often wins.",
+      "target": "In a world where",
+      "genre": "article",
+      "rendered": "[In a world where] time is money, convenience often wins.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "The rapidly evolving landscape of online retail presents new challenges.",
+      "target": "rapidly evolving landscape",
+      "genre": "article",
+      "rendered": "The rapidly [evolving landscape] of online retail presents new challenges.",
+      "partial": true,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The advent of streaming has changed how audiences discover music.",
+      "target": "The advent of",
+      "genre": "article",
+      "rendered": "[The advent of] streaming has changed how audiences discover music.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "Remote work is here to stay.",
+      "target": "here to stay",
+      "genre": "article",
+      "rendered": "Remote work is [here to stay].",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "The city has become a hub for innovation in renewable energy.",
+      "target": "a hub for innovation",
+      "genre": "article",
+      "rendered": "The city has become a hub for innovation in renewable energy.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The old theater stands as a testament to the town’s resilience.",
+      "target": "stands as a testament",
+      "genre": "article",
+      "rendered": "The old theater [stands as a testament to] the town’s resilience.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "The district is steeped in history and full of character.",
+      "target": "steeped in history",
+      "genre": "article",
+      "rendered": "The district is [steeped in history] and full of character.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "The waterfront is a vibrant tapestry of sights and sounds.",
+      "target": "a vibrant tapestry",
+      "genre": "article",
+      "rendered": "The waterfront is a vibrant tapestry of sights and sounds.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Visitors can immerse themselves in the local culture.",
+      "target": "immerse themselves in",
+      "genre": "article",
+      "rendered": "Visitors can immerse themselves in the local culture.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The trail takes hikers off the beaten path and into the forest.",
+      "target": "off the beaten path",
+      "genre": "article",
+      "rendered": "The trail takes hikers off the beaten path and into the forest.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The festival offers a feast for the senses.",
+      "target": "a feast for the senses",
+      "genre": "article",
+      "rendered": "The festival offers [a feast for the senses].",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "The gardens provide a welcome respite from the summer heat.",
+      "target": "a welcome respite",
+      "genre": "article",
+      "rendered": "The gardens provide a welcome respite from the summer heat.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The novel weaves together stories of love and loss.",
+      "target": "weaves together",
+      "genre": "article",
+      "rendered": "The novel weaves together stories of love and loss.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The film leaves a lasting impression on audiences of all ages.",
+      "target": "leaves a lasting impression",
+      "genre": "article",
+      "rendered": "The film leaves [a lasting impression] on audiences of all ages.",
+      "partial": true,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The decision could have far-reaching implications for local schools.",
+      "target": "far-reaching implications",
+      "genre": "article",
+      "rendered": "The decision could have [far-reaching implications] for local schools.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "The findings highlight the need for better access to care.",
+      "target": "highlight the need for",
+      "genre": "article",
+      "rendered": "The findings highlight the need for better access to care.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Education is the cornerstone of a thriving democracy.",
+      "target": "the cornerstone of",
+      "genre": "article",
+      "rendered": "Education is [the cornerstone of] a thriving democracy.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "The benefits of regular exercise go beyond physical health.",
+      "target": "go beyond",
+      "genre": "article",
+      "rendered": "The benefits of regular exercise go beyond physical health.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The causes of burnout are complex and multifaceted.",
+      "target": "complex and multifaceted",
+      "genre": "article",
+      "rendered": "The causes of burnout are complex and multifaceted.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "A holistic approach to urban planning can improve quality of life.",
+      "target": "holistic approach",
+      "genre": "article",
+      "rendered": "[A holistic approach] to urban planning can improve quality of life.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "The debate raises a fundamental question about who owns our data.",
+      "target": "a fundamental question",
+      "genre": "article",
+      "rendered": "The debate raises a fundamental question about who owns our data.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Researchers are only scratching the surface of what these cells can do.",
+      "target": "only scratching the surface",
+      "genre": "article",
+      "rendered": "Researchers are only scratching the surface of what these cells can do.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The challenge lies in turning promises into action.",
+      "target": "The challenge lies in",
+      "genre": "article",
+      "rendered": "The challenge lies in turning promises into action.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "As we look to the future, collaboration will be essential.",
+      "target": "As we look to the future",
+      "genre": "article",
+      "rendered": "[As we look to the future], collaboration will be essential.",
+      "partial": true,
+      "hit": true,
+      "false_alarm": false
+    },
+    {
+      "text": "The first digital camera in the collection dates to 1988.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The first digital camera in the collection dates to 1988.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The school keeps a world map in every classroom.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The school keeps a world map in every classroom.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Glaciers carved the landscape over thousands of years.",
+      "target": "",
+      "genre": "article",
+      "rendered": "Glaciers carved the landscape over thousands of years.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The Advent calendar sold out in November.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The Advent calendar sold out in November.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Most guests stay for two nights.",
+      "target": "",
+      "genre": "article",
+      "rendered": "Most guests stay for two nights.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The front wheel has a steel hub.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The front wheel has a steel hub.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The last row of seats stands empty on weekdays.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The last row of seats stands empty on weekdays.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The tea leaves steeped in cold water overnight.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The tea leaves steeped in cold water overnight.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The museum bought the tapestry at auction.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The museum bought the tapestry at auction.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Divers immerse the samples in seawater.",
+      "target": "",
+      "genre": "article",
+      "rendered": "Divers immerse the samples in seawater.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The path ends at a wooden gate.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The path ends at a wooden gate.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The feast began shortly after sunset.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The feast began shortly after sunset.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The county offers respite care on weekends.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The county offers respite care on weekends.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "She weaves the reeds into baskets by hand.",
+      "target": "",
+      "genre": "article",
+      "rendered": "She weaves the reeds into baskets by hand.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The boot left an impression in the mud.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The boot left an impression in the mud.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The vote took place behind closed doors.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The vote took place behind closed doors.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The evening highlight was a duet by two sisters.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The evening highlight was a duet by two sisters.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Workers found a time capsule inside the cornerstone of the courthouse.",
+      "target": "",
+      "genre": "article",
+      "rendered": "Workers found a time capsule inside [the cornerstone of] the courthouse.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": true
+    },
+    {
+      "text": "The fence runs beyond the edge of the property.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The fence runs beyond the edge of the property.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The apartment complex has its own pool.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The apartment complex has its own pool.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The northern approach to the bridge remains closed.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The northern approach to the bridge remains closed.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The first question came from a local reporter.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The first question came from a local reporter.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "Scratching the surface of the tile exposed a layer of red clay.",
+      "target": "",
+      "genre": "article",
+      "rendered": "Scratching the surface of the tile exposed a layer of red clay.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The last clue lies in a letter from his mother.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The last clue lies in a letter from his mother.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    },
+    {
+      "text": "The committee will look at future costs in May.",
+      "target": "",
+      "genre": "article",
+      "rendered": "The committee will look at future costs in May.",
+      "partial": false,
+      "hit": false,
+      "false_alarm": false
+    }
+  ],
+  "meets_goal": false,
+  "ms_per_pass": 4.39
+}

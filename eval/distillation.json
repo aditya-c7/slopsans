@@ -1,0 +1,43 @@
+{
+  "baseline": {
+    "agreement": 0.7665678879310345,
+    "mae": 0.24741635291149483,
+    "teacher_auc": 0.8587509310384792,
+    "origin_auc": 0.9772404909984393,
+    "threshold": -4520,
+    "temperature": 5289.6792
+  },
+  "logits-14000": {
+    "agreement": 0.8348599137931034,
+    "mae": 0.18348155358051688,
+    "teacher_auc": 0.9120242111537915,
+    "origin_auc": 0.9288686781802727,
+    "threshold": 1070,
+    "temperature": 6294.9876
+  },
+  "selected": "soft-30000",
+  "logits-30000": {
+    "agreement": 0.8353987068965517,
+    "mae": 0.1808887084345405,
+    "teacher_auc": 0.9142336252927606,
+    "origin_auc": 0.93058873016684,
+    "threshold": 906,
+    "temperature": 6608.0231
+  },
+  "soft-14000": {
+    "agreement": 0.8375538793103449,
+    "mae": 0.18234973219482362,
+    "teacher_auc": 0.9152386128505658,
+    "origin_auc": 0.9202898277255499,
+    "threshold": -251,
+    "temperature": 5880.9464
+  },
+  "soft-30000": {
+    "agreement": 0.8391702586206896,
+    "mae": 0.17888907767528328,
+    "teacher_auc": 0.9182080866551086,
+    "origin_auc": 0.9218155614827956,
+    "threshold": -180,
+    "temperature": 6068.8121
+  }
+}

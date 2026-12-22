@@ -1,0 +1,602 @@
+[
+  {
+    "text": "In today's fast-paced world, even breakfast is a negotiation with the clock.",
+    "target": "today's fast-paced world",
+    "genre": "article"
+  },
+  {
+    "text": "Few careers illustrate the power of perseverance quite like Elena's.",
+    "target": "the power of perseverance",
+    "genre": "article"
+  },
+  {
+    "text": "To understand this shift, we must delve into the history of the neighborhood.",
+    "target": "delve into",
+    "genre": "article"
+  },
+  {
+    "text": "The old market is a vibrant tapestry of cultures and cuisines.",
+    "target": "vibrant tapestry",
+    "genre": "article"
+  },
+  {
+    "text": "The rebuilt library stands as a testament to the resolve of local families.",
+    "target": "stands as a testament to",
+    "genre": "article"
+  },
+  {
+    "text": "The story of the canal serves as a powerful reminder that progress comes at a cost.",
+    "target": "serves as a powerful reminder",
+    "genre": "article"
+  },
+  {
+    "text": "These grants play a pivotal role in the cultural life of the county.",
+    "target": "play a pivotal role",
+    "genre": "article"
+  },
+  {
+    "text": "The challenge is to strike a delicate balance between tradition and innovation.",
+    "target": "strike a delicate balance",
+    "genre": "article"
+  },
+  {
+    "text": "For residents, it's not just a park, it's a lifeline.",
+    "target": "it's not just a park, it's",
+    "genre": "article"
+  },
+  {
+    "text": "The discovery sheds new light on the intricate dance between diet and sleep.",
+    "target": "sheds new light on",
+    "genre": "article"
+  },
+  {
+    "text": "The district is poised to redefine what urban living can look like.",
+    "target": "poised to redefine",
+    "genre": "article"
+  },
+  {
+    "text": "The answer lies in a multifaceted approach to civic engagement.",
+    "target": "multifaceted approach",
+    "genre": "article"
+  },
+  {
+    "text": "Farmers are learning to navigate an ever-changing landscape of consumer preferences.",
+    "target": "an ever-changing landscape",
+    "genre": "article"
+  },
+  {
+    "text": "At its core, the festival is a celebration of what makes us human.",
+    "target": "At its core",
+    "genre": "article"
+  },
+  {
+    "text": "Only time will tell whether the promise of reform becomes reality.",
+    "target": "Only time will tell",
+    "genre": "article"
+  },
+  {
+    "text": "By the time Elena got to the station, the last train had left.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "A faded tapestry hangs above the judge's chair.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The grant covered three months of rent and a secondhand stove.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "At its core the pear was brown and almost liquid.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "A loose wire inside the reminder clock caused the fire.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The landscape changes abruptly just past the cattle guard.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "Every Thursday the market stays open until nine.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The museum kept the original frame and replaced the glass.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "A delicate balance spring sits beneath the dial.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The canal cut two days off the trip from the mines.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The lead dancer learned the role in a week.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "Today's paper carries a correction on page six.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "The two buildings share a wall, a boiler and little else.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "A brass plate bears the date of the discovery.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "Nobody on the council could say who owned the park.",
+    "target": "",
+    "genre": "article"
+  },
+  {
+    "text": "I hope this email finds you well and that your week is off to a wonderful start.",
+    "target": "I hope this email finds you well",
+    "genre": "email"
+  },
+  {
+    "text": "I'm reaching out to express my sincere interest in the coordinator position.",
+    "target": "I'm reaching out to express my sincere interest",
+    "genre": "email"
+  },
+  {
+    "text": "I wanted to take a moment to express my gratitude for your continued support.",
+    "target": "take a moment to express my gratitude",
+    "genre": "email"
+  },
+  {
+    "text": "Please don't hesitate to reach out with any questions or concerns.",
+    "target": "Please don't hesitate to reach out",
+    "genre": "email"
+  },
+  {
+    "text": "Your feedback is invaluable as we work to improve the experience.",
+    "target": "Your feedback is invaluable",
+    "genre": "email"
+  },
+  {
+    "text": "We are thrilled to announce the arrival of our new scheduling system.",
+    "target": "thrilled to announce",
+    "genre": "email"
+  },
+  {
+    "text": "Rest assured, our team is working diligently to resolve the matter.",
+    "target": "Rest assured",
+    "genre": "email"
+  },
+  {
+    "text": "We sincerely apologize for any inconvenience this may have caused.",
+    "target": "sincerely apologize for any inconvenience",
+    "genre": "email"
+  },
+  {
+    "text": "I would welcome the opportunity to discuss how my skills align with your needs.",
+    "target": "welcome the opportunity to discuss",
+    "genre": "email"
+  },
+  {
+    "text": "Thank you for your patience and understanding during this transition.",
+    "target": "Thank you for your patience and understanding",
+    "genre": "email"
+  },
+  {
+    "text": "It was an absolute pleasure connecting with you at the summit.",
+    "target": "It was an absolute pleasure",
+    "genre": "email"
+  },
+  {
+    "text": "We remain committed to delivering exceptional service at every touchpoint.",
+    "target": "committed to delivering exceptional service",
+    "genre": "email"
+  },
+  {
+    "text": "I'm confident that together we can achieve remarkable results.",
+    "target": "I'm confident that together we can",
+    "genre": "email"
+  },
+  {
+    "text": "To ensure a seamless transition, please complete the attached form.",
+    "target": "To ensure a seamless transition",
+    "genre": "email"
+  },
+  {
+    "text": "I look forward to exploring potential synergies between our teams.",
+    "target": "exploring potential synergies",
+    "genre": "email"
+  },
+  {
+    "text": "I hope your knee feels better after the weekend.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Can you reach out to Ben before the warehouse closes?",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Please send the feedback form to my personal address.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "I found your email in my spam folder this morning.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "We're still waiting for the replacement part.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "The patience award goes to Nina for sitting through four rehearsals.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "I'll take a moment after lunch to check the numbers.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Could you bring the signed copy to our meeting?",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "The transition from payroll to billing takes about ten minutes.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "I can cover your shift if you're still sick.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Please don't move the chairs until the paint dries.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "I look forward to seeing the twins on Sunday.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Thank you for picking up the keys.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "I booked a table for six under your name.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Let's discuss the revised fee before I sign.",
+    "target": "",
+    "genre": "email"
+  },
+  {
+    "text": "Here's the thing about success that nobody tells you.",
+    "target": "Here's the thing",
+    "genre": "social"
+  },
+  {
+    "text": "Let that sink in for a moment.",
+    "target": "Let that sink in",
+    "genre": "social"
+  },
+  {
+    "text": "Read that again if you're serious about growth.",
+    "target": "Read that again",
+    "genre": "social"
+  },
+  {
+    "text": "Hot take: your morning routine is holding you back.",
+    "target": "Hot take:",
+    "genre": "social"
+  },
+  {
+    "text": "Unpopular opinion: the best productivity hack is saying no.",
+    "target": "Unpopular opinion:",
+    "genre": "social"
+  },
+  {
+    "text": "The secret sauce behind our growth was consistency.",
+    "target": "The secret sauce",
+    "genre": "social"
+  },
+  {
+    "text": "This little tool is an absolute game-changer for busy founders.",
+    "target": "an absolute game-changer",
+    "genre": "social"
+  },
+  {
+    "text": "Ready to take your business to the next level with AI?",
+    "target": "Ready to take your business to the next level",
+    "genre": "social"
+  },
+  {
+    "text": "Stop chasing perfection and start embracing progress.",
+    "target": "Stop chasing perfection and start",
+    "genre": "social"
+  },
+  {
+    "text": "What if I told you that failure was your greatest asset?",
+    "target": "What if I told you",
+    "genre": "social"
+  },
+  {
+    "text": "Here are five lessons I wish I knew sooner about building a team.",
+    "target": "Here are five lessons I wish I knew sooner",
+    "genre": "social"
+  },
+  {
+    "text": "The future isn't coming, it's already here and it's moving fast.",
+    "target": "The future isn't coming, it's already here",
+    "genre": "social"
+  },
+  {
+    "text": "You don't need more motivation, you need a system.",
+    "target": "You don't need more motivation, you need",
+    "genre": "social"
+  },
+  {
+    "text": "Drop a comment below if this resonates with you.",
+    "target": "Drop a comment below",
+    "genre": "social"
+  },
+  {
+    "text": "Let's unpack why this matters for creators everywhere.",
+    "target": "Let's unpack",
+    "genre": "social"
+  },
+  {
+    "text": "The sauce leaked all over my bag on the way home.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "I had to read that again because I thought it said twelve dollars.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "The sink in our hotel room is about knee high.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "We made it to the next level with one life left.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Hot coffee and a quiet house for once.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Here's the thing I bought at the flea market yesterday.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "I wish I knew who left these flowers on my porch.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Stop by the booth for a free print.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Already here and there's a line around the block.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "My kid just told me I'm too old for glitter.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "I still need to unpack the boxes from June.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "What if we took the train this year?",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Found my old camera and the battery still works.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Drop the kids off at the red gate today.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "I got five whole minutes into my run before it hailed.",
+    "target": "",
+    "genre": "social"
+  },
+  {
+    "text": "Our platform seamlessly integrates with your existing technology stack.",
+    "target": "seamlessly integrates",
+    "genre": "technical"
+  },
+  {
+    "text": "This framework offers a robust and scalable solution for modern enterprises.",
+    "target": "a robust and scalable solution",
+    "genre": "technical"
+  },
+  {
+    "text": "Developers can harness the power of machine learning with a single API call.",
+    "target": "harness the power of",
+    "genre": "technical"
+  },
+  {
+    "text": "The new dashboard empowers users to make data-driven decisions with ease.",
+    "target": "empowers users to",
+    "genre": "technical"
+  },
+  {
+    "text": "The toolkit leverages cutting-edge algorithms to optimize performance.",
+    "target": "leverages cutting-edge",
+    "genre": "technical"
+  },
+  {
+    "text": "This feature unlocks the full potential of your data infrastructure.",
+    "target": "unlocks the full potential",
+    "genre": "technical"
+  },
+  {
+    "text": "In the ever-evolving world of software development, agility is key.",
+    "target": "In the ever-evolving world of",
+    "genre": "technical"
+  },
+  {
+    "text": "The SDK bridges the gap between complex infrastructure and intuitive design.",
+    "target": "bridges the gap between",
+    "genre": "technical"
+  },
+  {
+    "text": "The release paves the way for a new era of distributed computing.",
+    "target": "paves the way for",
+    "genre": "technical"
+  },
+  {
+    "text": "It's worth noting that the client retries failed requests by default.",
+    "target": "It's worth noting that",
+    "genre": "technical"
+  },
+  {
+    "text": "Let's dive into the inner workings of the rendering engine.",
+    "target": "Let's dive into",
+    "genre": "technical"
+  },
+  {
+    "text": "The adapter streamlines the process of connecting disparate data sources.",
+    "target": "streamlines the process of",
+    "genre": "technical"
+  },
+  {
+    "text": "Our engine takes a holistic approach to resource management.",
+    "target": "a holistic approach",
+    "genre": "technical"
+  },
+  {
+    "text": "The library boasts a wide array of powerful customization options.",
+    "target": "boasts a wide array of",
+    "genre": "technical"
+  },
+  {
+    "text": "Whether you're a seasoned developer or just getting started, this guide has you covered.",
+    "target": "Whether you're a seasoned developer or just getting started",
+    "genre": "technical"
+  },
+  {
+    "text": "Use a robust estimator when the sample contains outliers.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The test harness starts a local server on port 8080.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "An array of four bytes holds the address.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The new adapter draws power from the USB port.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The integrator computes the area under the curve.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "A gap between samples indicates that the sensor went offline.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The default client retries twice before returning an error.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The engine drops frames when the queue fills up.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Set the cutting depth to three millimeters.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The dashboard shows how many users signed in yesterday.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "This process owns the lock until the write completes.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Each stack frame stores a return address.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The release branch accepts fixes until Friday.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "The renderer draws a seamless tile across the viewport.",
+    "target": "",
+    "genre": "technical"
+  },
+  {
+    "text": "Run the migration before starting the worker.",
+    "target": "",
+    "genre": "technical"
+  }
+]
