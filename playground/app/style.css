@@ -30,47 +30,21 @@ footer {
   align-items: center;
   justify-content: space-between;
 }
-h1 {
+header h1 {
   font-size: 18px;
   line-height: 1.3;
   margin: 0;
   letter-spacing: -0.065em;
 }
-h1 span {
+header h1 span {
   text-decoration: underline wavy #fa2b40 1.4px;
   text-underline-offset: 3px;
   text-decoration-skip-ink: none;
 }
-textarea {
-  flex: 1;
-  width: 100%;
-  min-height: 0;
-  padding: 0 0 1em;
-  margin: clamp(20px, 4vh, 44px) 0 24px;
-  border: none;
-  outline: none;
-  resize: none;
-  background: transparent;
-  color: inherit;
-  caret-color: #f32f48;
-  font-family: Slop, sans-serif;
-  font-size: 17px;
-  line-height: 1.65;
-  font-kerning: normal;
-  font-feature-settings: 'calt' 1;
-  letter-spacing: normal;
-}
-textarea::placeholder {
-  color: #aaaab0;
-  opacity: 1;
-}
-textarea.plain {
-  font-feature-settings: 'calt' 0;
-}
 ::selection {
   background: #dce8ff;
 }
-a,
+header a,
 button {
   display: inline-flex;
   gap: 8px;
@@ -111,7 +85,7 @@ button:hover {
 }
 .count {
   margin-right: auto;
-  margin-left: 20px;
+
   font-size: 13px;
   color: #707079;
   font-variant-numeric: tabular-nums;
@@ -158,4 +132,335 @@ output {
 }
 output:empty {
   visibility: hidden;
+}
+.writer {
+  width: min(740px, 94%);
+  padding-top: 20px;
+  gap: 8px;
+}
+.writer header {
+  gap: 6px;
+}
+.writer header h1 {
+  margin-right: 12px;
+  white-space: nowrap;
+}
+.spacer {
+  flex: 1;
+}
+.writer svg {
+  width: 17px;
+  height: 17px;
+  stroke-width: 1.8;
+  flex: none;
+}
+.writer button,
+.writer header a,
+select {
+  min-height: 34px;
+  justify-content: center;
+  padding: 0 9px;
+  gap: 6px;
+  border-radius: 7px;
+  color: #48494f;
+  font-weight: 480;
+  white-space: nowrap;
+}
+.writer button:hover,
+.writer header a:hover,
+.writer button[aria-expanded='true'],
+.writer button[aria-pressed='true'],
+select:hover {
+  background: #ededf0;
+  color: #101013;
+}
+.writer button:disabled {
+  opacity: 0.35;
+  cursor: default;
+  background: none;
+}
+.menu {
+  position: relative;
+}
+.menu > button svg:last-child {
+  width: 13px;
+}
+.menu:last-child > button {
+  background: #222326;
+  color: white;
+  padding: 0 13px;
+}
+.popup {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  min-width: 204px;
+  width: max-content;
+  max-width: min(330px, 92vw);
+  max-height: 55dvh;
+  overflow: auto;
+  z-index: 5;
+  box-shadow:
+    0 6px 28px #14132014,
+    0 1px 5px #1111;
+  background: white;
+  border: 1px solid #e9e9ec;
+  padding: 6px;
+  border-radius: 13px;
+}
+.menu:first-of-type .popup {
+  right: auto;
+  left: 0;
+}
+.popup button,
+.popup a {
+  display: flex;
+  justify-content: flex-start !important;
+  width: 100%;
+  min-height: 38px;
+  gap: 11px;
+}
+.popup span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.popup .danger {
+  color: #ac2838;
+}
+.toolbar,
+.find {
+  display: flex;
+  align-items: center;
+  background: #f7f7f8;
+  padding: 5px;
+  border-radius: 11px;
+  overflow-x: auto;
+  flex: none;
+  gap: 2px;
+  justify-content: space-between;
+}
+.toolbar button {
+  min-width: 34px;
+}
+select {
+  border: 0;
+  font: 13px system-ui;
+  background: transparent;
+  cursor: pointer;
+}
+.find {
+  flex-wrap: wrap;
+}
+.find input {
+  min-width: 100px;
+  flex: 1;
+  font: 14px system-ui;
+  padding: 7px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+.ProseMirror-search-match {
+  background: #ffed95;
+}
+.ProseMirror-active-search-match {
+  background: #ffc479;
+}
+.paper {
+  overflow-y: auto;
+  flex: 1;
+  padding: clamp(22px, 5vh, 62px) 26px 0;
+  display: flex;
+  flex-direction: column;
+  scroll-padding: 30px;
+}
+.paper input {
+  font:
+    600 30px/1.3 Slop,
+    sans-serif;
+  letter-spacing: -0.035em;
+  border: 0;
+  padding: 0;
+  margin-bottom: 16px;
+  outline: none;
+  color: inherit;
+  width: 100%;
+  background: transparent;
+}
+.paper input::placeholder {
+  color: #9a9aa2;
+}
+.body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+.body .tiptap {
+  font-variant-ligatures: normal;
+  font-size: 17px;
+  line-height: 1.68;
+  font-family: Slop, sans-serif;
+  letter-spacing: normal;
+  font-kerning: normal;
+  font-feature-settings: 'calt' 1;
+  caret-color: #f32f48;
+  outline: none;
+  flex: 1;
+  overflow-wrap: anywhere;
+  padding-bottom: 15vh;
+}
+.body.plain .tiptap {
+  font-feature-settings: 'calt' 0;
+}
+.empty .tiptap p:first-child::before {
+  float: left;
+  content: 'Paste or type here…';
+  color: #9a9aa2;
+  pointer-events: none;
+  height: 0;
+}
+.tiptap p {
+  margin: 0 0 0.86em;
+}
+.tiptap li p {
+  margin: 0;
+}
+.tiptap :is(h1, h2, h3) {
+  line-height: 1.3;
+  letter-spacing: -0.025em;
+  margin: 1em 0 0.45em;
+}
+.tiptap > :first-child {
+  margin-top: 0;
+}
+.tiptap blockquote {
+  border-left: 3px solid #d9d9df;
+  margin: 1em 0;
+  padding-left: 1em;
+  color: #565662;
+}
+.tiptap a {
+  color: #225fcc;
+  text-underline-offset: 3px;
+}
+.tiptap pre,
+.tiptap code {
+  font-size: 0.92em;
+  background: #f5f5f6;
+  white-space: pre-wrap;
+  padding: 3px;
+  border-radius: 5px;
+}
+.writer footer,
+.writer small,
+.writer output {
+  margin: 0 26px;
+}
+.writer footer {
+  font-size: 12px;
+  color: #707079;
+  gap: 10px;
+}
+.writer footer button {
+  padding: 0;
+}
+.writer footer .count {
+  margin-right: 0;
+  white-space: nowrap;
+}
+.writer [role='status'] {
+  margin-right: auto;
+}
+@media (max-width: 680px) {
+  .writer {
+    padding: 10px 0;
+    width: 94%;
+  }
+  .writer header {
+    gap: 0;
+  }
+  .writer header h1 {
+    margin-right: 2px;
+    font-size: 16px;
+  }
+  .menu > button {
+    padding: 0 6px;
+    gap: 3px;
+    font-size: 12px;
+  }
+  .menu > button svg:first-child {
+    display: none;
+  }
+  .writer header h1 {
+    margin-right: 6px;
+  }
+  .writer small {
+    font-size: 11px;
+  }
+  .menu:last-child > button {
+    padding: 0 7px;
+  }
+  .menu .popup,
+  .menu:first-of-type .popup {
+    position: fixed;
+    top: 54px;
+    left: auto;
+    right: 3%;
+  }
+  .paper {
+    padding: 25px 9px 0;
+  }
+  .paper input {
+    font-size: 26px;
+  }
+  .writer footer,
+  .writer small,
+  .writer output {
+    margin: 0 9px;
+  }
+  .writer footer {
+    gap: 7px;
+  }
+  .toolbar {
+    scrollbar-width: thin;
+  }
+  .find input {
+    font-size: 16px;
+  }
+}
+@media (max-width: 365px) {
+  .menu > button svg {
+    display: none;
+  }
+  .writer footer {
+    font-size: 11px;
+  }
+  .writer footer button {
+    gap: 3px;
+    font-size: 12px;
+  }
+}
+@media print {
+  .writer header,
+  .writer footer,
+  .writer small,
+  .toolbar,
+  .find,
+  .writer output,
+  .meter,
+  .paper input:placeholder-shown {
+    display: none;
+  }
+  .writer,
+  .paper,
+  .body {
+    display: block;
+    width: 100%;
+    height: auto;
+    overflow: visible;
+    padding: 0;
+  }
+  .body .tiptap {
+    font-feature-settings: 'calt' 0;
+    padding: 0;
+  }
 }
