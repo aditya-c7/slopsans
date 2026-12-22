@@ -27,7 +27,7 @@ The font does this with OpenType contextual alternates. The editor saves drafts 
 
 ## Install
 
-**On your computer**, download [SlopSans.ttf](https://github.com/context-dot-dev/slopsans/raw/main/dist/SlopSans.ttf), open it, and choose **Install**. Select a draft in an editor that supports contextual alternates and switch its font to Slop Sans. Switch back to your usual typeface when you're done.
+**On your computer**, download [SlopSans.ttf](https://slopsans.vercel.app/SlopSans.ttf), open it, and choose **Install**. Select a draft in an editor that supports contextual alternates and switch its font to Slop Sans. Switch back to your usual typeface when you're done.
 
 **On the web**, put [SlopSans.woff2](dist/SlopSans.woff2) beside your stylesheet.
 
@@ -49,7 +49,7 @@ Chrome on macOS is the tested reference. Some apps disable contextual alternates
 
 ## Run locally
 
-For the blank Next.js playground, run these commands from the repository root with Node.js 24.
+For the Next.js editor, run these commands from the repository root with Node.js 24.
 
 ```sh
 cd playground
@@ -57,11 +57,13 @@ npm ci
 npm run dev
 ```
 
-Open [localhost:3000](http://localhost:3000). The app copies the font, film, and captions from `dist/` at startup. Run `npm run build` for a static site in `playground/out/`.
+Open [localhost:3000](http://localhost:3000). The app copies the font, film, captions and benchmark report at startup. Run `npm run build` for a static site in `playground/out/`.
 
 For the full offline editor, open `dist/index.html` in Chrome after cloning the repository. Choose **Tech** to try a longer sample. The optional MiniLM model loads only when selected.
 
 ## Benchmarks
+
+[![AI passages caught at a 1% human false alarm limit. Slop Sans and EcoGPT scored 62.8% and 61.0% across six development sources, and 91.3% and 33.8% on the filtered HAPE reserve.](docs/assets/benchmark.svg)](https://slopsans.vercel.app/benchmarks/)
 
 We tested 432 distinct synthetic English sentences. We used one of the two sets to develop the phrase rules, so these counts measure regression coverage.
 
@@ -72,16 +74,16 @@ We tested 432 distinct synthetic English sentences. We used one of the two sets 
 | Missed the target entirely | 38 of 215 |
 | Flagged a control sentence | 2 of 217 |
 
-A full match can include extra words. On the separate 100-target set, full matches stayed at 55 with two false alarms on 100 controls. The [evaluation report](eval/report.html) includes individual examples.
+A full match can include extra words. On the separate 100-target set, full matches stayed at 55 with two false alarms on 100 controls. The [evaluation report](https://slopsans.vercel.app/benchmarks/) includes individual examples.
 
 The **passage scorer** checks longer drafts. We measured the share of machine-written passages caught while allowing each model to flag at most 1% of human passages. We set thresholds separately for each row and model.
 
-| Passages | v3.0 | v3.1 | EcoGPT |
-| --- | ---: | ---: | ---: |
-| Six sources used for selection, 1,850 pairs | 9.7% | 62.8% | 61.0% |
-| HAPE reserve after overlap filtering, 485 pairs | 41.4% | 91.3% | 33.8% |
+| Passages | Slop Sans | EcoGPT |
+| --- | ---: | ---: |
+| Six sources used for selection, 1,850 pairs | 62.8% | 61.0% |
+| HAPE reserve after overlap filtering, 485 pairs | 91.3% | 33.8% |
 
-With exactly 17 human flags each on the six sources, v3.1 caught 1,127 passages and EcoGPT caught 1,129. With three each on the reserve, v3.1 caught 426 and EcoGPT caught 164. The reserve tests new documents from a familiar corpus. The editor uses a fixed threshold that flagged 47 of 1,850 human passages across the six sources. Neither a score nor an underline establishes authorship.
+With exactly 17 human flags each on the six sources, Slop Sans caught 1,127 passages and EcoGPT caught 1,129. With three each on the reserve, Slop Sans caught 426 and EcoGPT caught 164. The reserve tests new documents from a familiar corpus. The editor uses a fixed threshold that flagged 47 of 1,850 human passages across the six sources. Neither a score nor an underline establishes authorship.
 
 [Training and evaluation methods](DESIGN.md) · [Benchmark results](eval/ranking.json) · [Film download](dist/Spare-Key.mp4) · [English captions](dist/Spare-Key.vtt)
 
