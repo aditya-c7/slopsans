@@ -4,6 +4,7 @@ from copy import copy
 from unicodedata import normalize
 
 from fontTools.otlLib.builder import buildLookup, buildPairPosGlyphs, buildValue
+from fontTools.pens.recordingPen import RecordingPen, replayRecording
 from fontTools.pens.transformPen import TransformPen
 from fontTools.pens.ttGlyphPen import TTGlyphPen
 
@@ -26,9 +27,23 @@ def design(font):
             if suffix and name + suffix in font["glyf"]:
                 table.cmap[code] = name + suffix
 
+    refine_letters(font)
     # Soften the square dot shared by the companion i and j. Keep its anchor.
     soft_dot(font, "uni0307.ss07", 214, 60, 8)
     soft_dot(font, "period", 248, 80, 11)
+    # These marks have a separate dot contour. Match the period's curvature,
+    # retaining their original bounding boxes and side bearings.
+    for name in ("exclam", "question", "exclamdown", "questiondown"):
+        glyph = font["glyf"][name]
+        start = glyph.endPtsOfContours[0] + 1
+        dot = glyph.coordinates[start:]
+        x = min(a for a, b in dot)
+        y = min(b for a, b in dot)
+        strokes, _ = split_outline(font["glyf"], name)
+        pen = TTGlyphPen(None)
+        replayRecording(strokes, pen)
+        draw_dot(pen, x, y, 269, 90)
+        font["glyf"][name] = pen.glyph()
     # Comma and semicolon also use the right quotation mark in this face.
     pen = TTGlyphPen(None)
     pen.moveTo((160, 923))
@@ -50,6 +65,12 @@ def soft_dot(font, name, w, r, dy):
     glyph = font["glyf"][name]
     x, y = (glyph.xMin + glyph.xMax - w) // 2, glyph.yMin + dy
     pen = TTGlyphPen(None)
+    draw_dot(pen, x, y, w, r)
+    font["glyf"][name] = pen.glyph()
+    font["hmtx"][name] = (font["hmtx"][name][0], x)
+
+
+def draw_dot(pen, x, y, w, r):
     pen.moveTo((x + r, y))
     pen.qCurveTo((x, y), (x, y + r))
     pen.lineTo((x, y + w - r))
@@ -59,8 +80,6 @@ def soft_dot(font, name, w, r, dy):
     pen.lineTo((x + w, y + r))
     pen.qCurveTo((x + w, y), (x + w - r, y))
     pen.closePath()
-    font["glyf"][name] = pen.glyph()
-    font["hmtx"][name] = (font["hmtx"][name][0], x)
 
 
 def alias_rows(coverage, rows, aliases):
@@ -125,3 +144,88 @@ def restore_layout(font, original):
             if lang:
                 lang.FeatureIndex.extend(range(first, len(features)))
     font["GPOS"] = original
+
+
+def refine_letters(font):
+    # The source outlines are pinned. Edit base letters so their accented
+    # composites inherit the same terminals without moving the anchors.
+    glyf = font["glyf"]
+    # Open up the apertures and use a consistent angled cut on the terminals.
+    changes = {
+        "a": {21: (335, 866), 22: (306, 836), 23: (149, 918), 24: (217, 1018)},
+        "e": {
+            33: (800, 168),
+            34: (869, 226),
+            35: (895, 274),
+            36: (1053, 201),
+            37: (1004, 109),
+        },
+        "c": {
+            12: (1014, 944),
+            13: (1043, 880),
+            14: (878, 805),
+            15: (861, 841),
+            31: (864, 261),
+            32: (881, 312),
+            33: (1047, 237),
+            34: (1017, 166),
+        },
+        "t": {
+            0: (576, 1118),
+            1: (545, 964),
+            4: (188, 1346),
+            5: (368, 1412),
+            11: (549, 156),
+            12: (594, 171),
+            13: (643, 29),
+            14: (597, 8),
+        },
+        "l.ss02": {11: (472, 155), 12: (505, 169), 13: (555, 23), 14: (511, 4)},
+        "f": {0: (636, 1118), 1: (605, 964)},
+        "r": {10: (725, 1131), 11: (699, 950), 12: (680, 955)},
+        "y": {0: (116, -389), 1: (174, -236), 2: (207, -252), 26: (166, -413)},
+    }
+    for name, edits in changes.items():
+        for point, position in edits.items():
+            glyf[name].coordinates[point] = position
+
+    # Lighten the I crossbars and soften their joins with the stem.
+    pen = TTGlyphPen(None)
+    pen.moveTo((92, 0))
+    pen.lineTo((92, 148))
+    pen.lineTo((278, 148))
+    pen.qCurveTo((357, 148), (357, 215))
+    pen.lineTo((357, 1275))
+    pen.qCurveTo((357, 1342), (278, 1342))
+    pen.lineTo((92, 1342))
+    pen.lineTo((92, 1490))
+    pen.lineTo((811, 1490))
+    pen.lineTo((811, 1342))
+    pen.lineTo((626, 1342))
+    pen.qCurveTo((547, 1342), (547, 1275))
+    pen.lineTo((547, 215))
+    pen.qCurveTo((547, 148), (626, 148))
+    pen.lineTo((811, 148))
+    pen.lineTo((811, 0))
+    pen.closePath()
+    glyf["I.1"] = pen.glyph()
+
+    # Carry the Q's diagonal into a curved tail, keeping the original bowl.
+    _, bowl = split_outline(glyf, "Q")
+    pen = TTGlyphPen(None)
+    pen.moveTo((717, 447))
+    pen.lineTo((922, 447))
+    pen.lineTo((1082, 251))
+    pen.qCurveTo((1229, 48), (1414, 42))
+    pen.lineTo((1445, -130))
+    pen.qCurveTo((1181, -138), (970, 132))
+    pen.closePath()
+    replayRecording(bowl, pen)
+    glyf["Q"] = pen.glyph()
+
+
+def split_outline(glyf, name):
+    outline = RecordingPen()
+    glyf[name].draw(outline, glyf)
+    end = outline.value.index(("closePath", ())) + 1
+    return outline.value[:end], outline.value[end:]

@@ -14,12 +14,12 @@ with sync_playwright() as pw:
     page = browser.new_page(permissions=["clipboard-read", "clipboard-write"])
     page.set_default_timeout(5500)
     page.goto(url)
-    box = page.get_by_role("textbox")
+    box = page.get_by_role("textbox", name="Document body")
     box.wait_for()
     page.wait_for_function(
-        "document.activeElement===document.querySelector('textarea')"
+        "document.activeElement===document.querySelector('[contenteditable=true]')"
     )
-    assert box.input_value() == ""
+    assert box.inner_text().strip() == ""
     assert box.evaluate("e=>getComputedStyle(e).fontKerning==='normal'")
     page.evaluate("document.fonts.ready")
     assert page.evaluate("document.fonts.check('26px Slop')")
@@ -27,7 +27,7 @@ with sync_playwright() as pw:
     page.on("request", lambda req: requests.append(req.url))
     page.evaluate("navigator.clipboard.writeText('Let that sink in')")
     box.press("ControlOrMeta+v")
-    assert box.input_value() == "Let that sink in"
+    assert box.inner_text().strip() == "Let that sink in"
 
     def red():
         image = Image.open(BytesIO(box.screenshot())).convert("RGB")
@@ -40,12 +40,16 @@ with sync_playwright() as pw:
     assert red() == 0
     box.press("ControlOrMeta+a")
     box.press("Backspace")
-    page.get_by_role("button", name="Try example").click()
+    def click(label):
+        page.get_by_role("button", name=label, exact=True).click()
+
+    click("Examples")
+    click("Phrase contrast")
     assert red() > 50
-    text = box.input_value()
+    text = box.inner_text().strip()
     toggle = page.get_by_role("switch")
     toggle.click()
-    assert red() == 0 and box.input_value() == text
+    assert red() == 0 and box.inner_text().strip() == text
     toggle.click()
     assert red() > 50
     assert not requests, requests
@@ -75,12 +79,52 @@ with sync_playwright() as pw:
     assert not requests, requests
     box.fill("Here’s the thing.\n" * 350)
     assert page.get_by_text("1,050 words", exact=True).is_visible()
-    assert box.evaluate("e=>e.scrollHeight>e.clientHeight")
-    page.get_by_role("button", name="Clear").click()
-    assert box.input_value() == ""
+    assert box.evaluate("e=>e.parentElement.parentElement.scrollHeight>e.parentElement.parentElement.clientHeight")
+    click("Drafts")
+    click("New draft")
+    assert box.inner_text().strip() == ""
     assert not signal.is_visible()
     page.set_viewport_size({"width": 1280, "height": 800})
     page.screenshot(path=out / "blank.png")
+    title = page.get_by_label("Document title")
+    title.fill("My draft")
+    box.fill("Let that sink in. A second sentence.")
+    box.press("ControlOrMeta+a")
+    click("Bold")
+    assert box.locator("strong").count() == 1
+    click("Undo")
+    assert box.locator("strong").count() == 0
+    click("Redo")
+    page.reload()
+    box.locator("strong").wait_for()
+    assert title.input_value() == "My draft"
+    click("Find and replace")
+    page.get_by_placeholder("Find", exact=True).fill("second")
+    page.get_by_placeholder("Replace with").fill("third")
+    click("Replace all")
+    click("Close search")
+    assert "third sentence" in box.inner_text()
+    click("Export")
+    with page.expect_download() as md:
+        click("Markdown")
+    assert "**Let that sink in. A third sentence.**" in md.value.path().read_text()
+    for label in ["Launch post", "Work email", "Personal essay", "Product update"]:
+        click("Examples")
+        click(label)
+        assert len(box.inner_text().split()) >= 45
+        page.screenshot(path=out / (label + ".png"))
+    click("Drafts")
+    click("My draft")
+    assert "third sentence" in box.inner_text()
+    click("Drafts")
+    page.locator('input[type=file]').set_input_files(
+        {"name": "notes.md", "mimeType": "text/markdown", "buffer": b"## Heading"})
+    box.locator("h2").wait_for()
+    click("Drafts")
+    page.once("dialog", lambda d: d.accept())
+    click("Delete current draft")
+    assert title.input_value() != "notes"
+    click("Export")
     with page.expect_download() as event:
         page.get_by_role("link", name="Download font").click()
     assert event.value.path().read_bytes() == Path("dist/SlopSans.ttf").read_bytes()
