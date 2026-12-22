@@ -55,24 +55,22 @@ How much does it catch?
 00:35.630 --> 00:39.490
 We tested it on 432 synthetic sentences.
 
-00:39.830 --> 00:42.800
-It underlined 131 clichés in full.
+00:39.970 --> 00:42.620
+It underlined 165 clichés in full.
 
-00:43.050 --> 00:45.310
-Missed part or all of 84.
+00:42.850 --> 00:44.740
+Missed part or all of 50.
 
-00:45.520 --> 00:47.600
-And raised four false alarms.
+00:44.940 --> 00:46.500
+And raised two false alarms.
 
-00:47.930 --> 00:51.080
-We also compared its passage scores
-with EcoGPT.
+00:47.920 --> 00:51.160
+On longer passages, we were
+neck and neck with EcoGPT.
 
-00:51.260 --> 00:53.890
-The two agreed about 85% of the time.
-
-00:54.100 --> 00:55.190
-That's agreement.
+00:51.380 --> 00:55.240
+Both caught about six in ten
+at a one percent false alarm limit.
 
 00:55.320 --> 00:57.320
 It can't tell you who wrote something.

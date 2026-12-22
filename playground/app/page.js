@@ -317,7 +317,8 @@ function Writer({ doc, docs, save, open, remove, error, show, setShow }) {
       </footer>
       <small>
         Trained with <a href="https://huggingface.co/ecogpt/dualdet-v3-9b">DualDet</a> by{' '}
-        <a href="https://ecogpt.com">EcoGPT</a> · <a href="/film/">Film</a>
+        <a href="https://ecogpt.com">EcoGPT</a> · <a href="/film/">Film</a> ·{' '}
+        <a href="/benchmarks/">Benchmarks</a>
       </small>
     </main>
   );

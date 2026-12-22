@@ -12,3 +12,8 @@ for (const file of [
 ]) {
   await copyFile('../dist/' + file, 'public/' + file);
 }
+
+await mkdir('public/benchmarks', { recursive: true });
+await copyFile('../eval/report.html', 'public/benchmarks/index.html');
+await mkdir('public/docs/assets', { recursive: true });
+await copyFile('../docs/assets/benchmark.svg', 'public/docs/assets/benchmark.svg');

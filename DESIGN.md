@@ -1,4 +1,4 @@
-# Slop Sans 3.1
+# Slop Sans
 
 [Try the offline editor](dist/index.html) · [Inspect the evaluation](eval/report.html)
 
@@ -9,7 +9,7 @@ Open index.html in Chrome and select Tech for a longer example. The TTF is insta
 ## What the font does
 
 - OpenType contextual alternates (GSUB calt) underline English clichés as you type. The compiler expands curated templates, mines phrases from paired corpora and fits a small Naive Bayes model to labeled word pairs. COLR paints the red lines with a monochrome fallback. No script is needed for highlighting.
-- Stylistic set 3 (GPOS ss03) computes the default document score. Each matching character sequence changes the advance width by a learned integer weight. The editor preprocesses up to 160 words, measures a hidden copy with ss03 off and on, and compares the difference to the calibrated cutoff. This runs locally. The offline editor retains v3.0 via ss01 and v2 via ss02. Leave all three sets off in visible text. Other editors would need to implement the same measurement to display a passage result.
+- Stylistic set 3 (GPOS ss03) computes the default document score. Each matching character sequence changes the advance width by a learned integer weight. The editor preprocesses up to 160 words, measures a hidden copy with ss03 off and on, and compares the difference to the calibrated cutoff. This runs locally. The offline editor also offers a probability model via ss01 and a conservative model via ss02. Leave all three sets off in visible text. Other editors would need to implement the same measurement to display a passage result.
 - Font + local classifier combines the ss01 and ss02 widths and the cleaned character and word counts using 55 small trees in combined.js. The trees were fitted on the calibration split.
 - MiniLM runs separately in the offline editor. Selecting it loads a 44 MiB local bundle containing the model, tokenizer and ONNX Runtime Web. It never changes the underlines.
 - The UI requests 45 or more words. It checks only the first 160. Shorter passages still get highlights. A flag is a style cue, never proof of authorship. The score can disagree with the underlines.
@@ -17,15 +17,13 @@ Open index.html in Chrome and select Tech for a longer example. The TTF is insta
 
 ## Evidence
 
-At a 1% human false-positive budget, 3.1 caught 443 of 485 machine continuations on the filtered reserve against 164 for EcoGPT and 432 for v2. On the six development sources the difference from EcoGPT was 1.8 percentage points with a paired 95% interval from −11.1 to +8.4 points. The editor’s fixed cutoff caught 423 of 485 and flagged three human passages on the reserve.
+At a 1% human false-positive budget, Slop Sans caught 443 of 485 machine continuations on the filtered reserve against 164 for EcoGPT. On the six development sources the difference from EcoGPT was 1.8 percentage points with a paired 95% interval from −11.1 to +8.4 points. The editor’s fixed cutoff caught 423 of 485 and flagged three human passages on the reserve.
 
-**Historical v3.0 comparison.** The 99% agreement goal remains open. On 3,700 held-out passages, decision agreement with EcoGPT rose from 61.4% for v2 to 74.0% for recalibrated v2, 85.4% for v3.0, 86.7% with the local classifier and 87.5% for offline MiniLM. Agreement comes at a cost. Version 3.0 flagged 45.7% of human passages at its default cutoff. MiniLM flagged 53.7%, EcoGPT 35.5% and conservative mode 3.4%. At a matched 1% human false alarm rate, recall was 9.7% for v3.0, 26.6% with the classifier, 33.1% for offline MiniLM, 43.2% for conservative mode and 61.0% for EcoGPT.
-
-The [report](eval/report.html) compares 1,850 human and 1,850 machine-written passages. The reference score is one minus the human origin probability. For the 1% comparison, the evaluator sets a separate cutoff for each model on the same human examples, with ties excluded. Each row is recalibrated, including the pooled row. These cutoffs measure ranking at a fixed false-positive budget. They differ from the editor’s fixed cutoff, which was set on development data. The historical counts in [score.json](eval/score.json) use the v3.0 cutoff and 0.5 for EcoGPT. Five pairs were dropped from both sides because a normalized scientific text repeated training or calibration data. Two short abstracts were scored directly below the UI length minimum.
+The [report](eval/report.html) compares 1,850 human and 1,850 machine-written passages. The reference score is one minus the human origin probability. For the 1% comparison, the evaluator sets a separate cutoff for each model on the same human examples, with ties excluded. Each row is recalibrated, including the pooled row. These cutoffs measure ranking at a fixed false-positive budget. They differ from the editor’s fixed cutoff, which was set on development data. The historical counts in [score.json](eval/score.json) use the ss01 cutoff and 0.5 for EcoGPT. Five pairs were dropped from both sides because a normalized scientific text repeated training or calibration data. Two short abstracts were scored directly below the UI length minimum.
 
 The four earlier phrase sets and the file named `unseen.json` are now development data. Of 440 synthetic examples, eight repeats are excluded from the aggregate. Full coverage rose from 131 to 165 of 215 targets, with 12 partial hits and two false alarms on 217 controls. Full coverage permits overlining. The 112 exact cases check both boundaries, character preservation and advances. The separate `extra.json` set still fails its 75% gate with 55 of 100 full matches, 63 overlaps and two false alarms.
 
-## Fitting the 3.1 scorer
+## Fitting the passage scorer
 
 We used EcoGPT’s probability for the correct class to weight training examples. A linear SVM first selects 48,000 character sequences using the original pairs and 16,140 pairs of human passages and Qwen3-4B rewrites. A second fit learns integer width adjustments after pruning. In the editor the cutoff is set on 3,712 validation pairs. It does not guarantee a fixed false alarm rate on future writing.
 
@@ -33,7 +31,7 @@ The development comparison includes the original six sources because we inspecte
 
 ## Training and evaluation data
 
-We scored 119,144 training passages and 7,424 validation passages with DualDet-v3-9B using BF16 on Modal H100s. Group splits and normalized-text deduplication exclude the evaluation passages. The v3.0 font fits a linear regressor to soft probabilities or clipped logits, prunes character sequences of lengths one through six, refits and quantizes to integer weights. We chose the 30,000-feature probability model by validation agreement minus 0.3 times mean absolute error. An affine calibration supplies the cutoff and score temperature. The input keeps case and replaces runs of digits with a zero.
+We scored 119,144 training passages and 7,424 validation passages with DualDet-v3-9B using BF16 on Modal H100s. Group splits and normalized-text deduplication exclude the evaluation passages. The ss01 classifier fits a linear regressor to soft probabilities or clipped logits, prunes character sequences of lengths one through six, refits and quantizes to integer weights. We chose the 30,000-feature probability model by validation agreement minus 0.3 times mean absolute error. An affine calibration supplies the cutoff and score temperature. The input keeps case and replaces runs of digits with a zero.
 
 We also fine-tuned [all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) for three epochs on the same soft labels. The second checkpoint won on the same validation criterion. It uses at most 320 WordPiece tokens. The offline export quantizes matrix rows to int8 and computes in float32. The GPU evaluation uses the unquantized checkpoint. We inspected earlier benchmark runs during development. The comparison uses withheld texts and is exploratory. Training overlap for the third-party reference is unknown.
 
@@ -89,7 +87,7 @@ python training/combine.py
 python eval/combined.py
 ```
 
-To refit the 3.1 scorer after preparing the training matrices, run the following. The generation step uses paid Modal GPUs and public training data. Qwen3 rewrites may vary between machines. The saved weights are the reference for exact font builds.
+To refit the passage scorer after preparing the training matrices, run the following. The generation step uses paid Modal GPUs and public training data. Qwen3 rewrites may vary between machines. The saved weights are the reference for exact font builds.
 
 ```sh
 uvx modal run training/paraphrase.py
