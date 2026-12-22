@@ -35,12 +35,28 @@ def fetch():
 
 
 @app.local_entrypoint()
-def main(download: bool = False, transfer: bool = False, distill: bool = False):
+def main(
+    download: bool = False,
+    transfer: bool = False,
+    distill: bool = False,
+    reserve: bool = False,
+):
     import json
     from pathlib import Path
 
     if download:
         fetch.remote()
+        return
+    if reserve:
+        import hashlib
+
+        data = Path(".cache/reserve.json").read_bytes()
+        texts = [s for pair in json.loads(data) for s in pair]
+        results = {
+            "sha256": hashlib.sha256(data).hexdigest(),
+            "human": score.remote(texts),
+        }
+        Path("eval/ecogpt-reserve.json").write_text(json.dumps(results))
         return
     if distill:
         import hashlib

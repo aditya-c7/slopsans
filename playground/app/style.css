@@ -16,13 +16,13 @@ body {
     sans-serif;
 }
 main {
-  width: min(840px, 88%);
+  width: min(688px, 88%);
   margin: auto;
   height: 100dvh;
   min-height: 310px;
   display: flex;
   flex-direction: column;
-  padding: clamp(20px, 6vh, 70px) 0 max(20px, env(safe-area-inset-bottom));
+  padding: clamp(20px, 4vh, 40px) 0 max(20px, env(safe-area-inset-bottom));
 }
 header,
 footer {
@@ -31,13 +31,13 @@ footer {
   justify-content: space-between;
 }
 h1 {
-  font-size: 22px;
+  font-size: 18px;
   line-height: 1.3;
   margin: 0;
   letter-spacing: -0.065em;
 }
 h1 span {
-  text-decoration: underline wavy #fa2b40 1.7px;
+  text-decoration: underline wavy #fa2b40 1.4px;
   text-underline-offset: 3px;
   text-decoration-skip-ink: none;
 }
@@ -46,17 +46,17 @@ textarea {
   width: 100%;
   min-height: 0;
   padding: 0 0 1em;
-  margin: clamp(32px, 9vh, 110px) 0 24px;
+  margin: clamp(20px, 4vh, 44px) 0 24px;
   border: none;
   outline: none;
   resize: none;
   background: transparent;
   color: inherit;
   caret-color: #f32f48;
-  font:
-    clamp(23px, 2.35vw, 34px)/1.55 Slop,
-    sans-serif;
-  font-kerning: none;
+  font-family: Slop, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  font-kerning: normal;
   font-feature-settings: 'calt' 1;
   letter-spacing: normal;
 }
@@ -79,7 +79,7 @@ button {
   text-decoration: none;
   cursor: pointer;
   font: inherit;
-  font-size: 14px;
+  font-size: 13px;
   padding: 0;
   background: none;
   border: none;
@@ -109,10 +109,17 @@ button:hover {
 [aria-checked='true'] span::before {
   transform: translateX(14px);
 }
+.count {
+  margin-right: auto;
+  margin-left: 20px;
+  font-size: 13px;
+  color: #707079;
+  font-variant-numeric: tabular-nums;
+}
 small {
   color: #707079;
   font-size: 12px;
-  margin-top: 12px;
+  margin-top: 4px;
 }
 small a {
   display: inline;
@@ -131,4 +138,24 @@ video {
   background: black;
   border-radius: 12px;
   margin-top: 26px;
+}
+.meter {
+  position: fixed;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+  white-space: pre;
+  font-family: Slop;
+  font-size: 2048px;
+  line-height: 1;
+  font-kerning: none;
+  pointer-events: none;
+}
+output {
+  color: #606066;
+  font-size: 13px;
+  min-height: 20px;
+}
+output:empty {
+  visibility: hidden;
 }

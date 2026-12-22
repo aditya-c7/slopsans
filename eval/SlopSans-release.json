@@ -1,5 +1,5 @@
 {
-  "sha256": "d9f86ddbfd2947a393d68d380884e9d1a746f90eb072d37028ae1fb81cadc4c4",
+  "sha256": "b07f11cce850ef1c882fe05824de569589279056c24b7b1b5f20025c07d5ef45",
   "misses": [],
   "release": [
     {
@@ -33,7 +33,7 @@
       "text": "I wanted to take a moment to recognize our volunteers.",
       "target": "I wanted to take a moment",
       "genre": "email",
-      "rendered": "[I wanted to take a moment] to recognize our volunteers.",
+      "rendered": "[I wanted to take a moment to] recognize our volunteers.",
       "partial": true,
       "hit": true,
       "false_alarm": false
@@ -1410,7 +1410,7 @@
       "text": "The islands are a hidden gem waiting to be discovered.",
       "target": "hidden gem",
       "genre": "article",
-      "rendered": "The islands are a [hidden gem] waiting to be discovered.",
+      "rendered": "The islands are [a hidden gem] waiting to be discovered.",
       "partial": true,
       "hit": true,
       "false_alarm": false
@@ -1491,7 +1491,7 @@
       "text": "The agreement marks a turning point in relations between the neighbors.",
       "target": "marks a turning point",
       "genre": "article",
-      "rendered": "The agreement [marks a turning point] in relations between the neighbors.",
+      "rendered": "The agreement [marks a turning point in] relations between the neighbors.",
       "partial": true,
       "hit": true,
       "false_alarm": false
@@ -1804,5 +1804,5 @@
     }
   ],
   "meets_goal": true,
-  "ms_per_pass": 6.14
+  "ms_per_pass": 5.74
 }
