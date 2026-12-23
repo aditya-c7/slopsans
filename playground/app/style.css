@@ -141,6 +141,29 @@ output:empty {
 .writer header {
   gap: 6px;
 }
+.writer header .context-logo {
+  position: absolute;
+  left: 24px;
+  height: 34px;
+  padding: 0;
+  gap: 0;
+}
+.context-logo img:last-child {
+  display: none;
+}
+@media (max-width: 1099px) {
+  .writer header .context-logo {
+    position: static;
+    flex: none;
+    margin-right: 10px;
+  }
+  .context-logo img:first-child {
+    display: none;
+  }
+  .context-logo img:last-child {
+    display: block;
+  }
+}
 .writer header h1 {
   margin-right: 12px;
   white-space: nowrap;
@@ -155,7 +178,7 @@ output:empty {
   flex: none;
 }
 .writer button,
-.writer header a,
+.writer .popup a,
 select {
   min-height: 34px;
   justify-content: center;
@@ -167,7 +190,7 @@ select {
   white-space: nowrap;
 }
 .writer button:hover,
-.writer header a:hover,
+.writer .popup a:hover,
 .writer button[aria-expanded='true'],
 .writer button[aria-pressed='true'],
 select:hover {

@@ -1,6 +1,8 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import contextLogo from './context-dev-logo-blue-black.svg';
+import contextMark from './context-dev-logomark-blue.svg';
 import { EditorContent, useEditor } from '@tiptap/react';
 import StarterKit from '@tiptap/starter-kit';
 import { Markdown } from '@tiptap/markdown';
@@ -207,6 +209,16 @@ function Writer({ doc, docs, save, open, remove, error, show, setShow }) {
   return (
     <main className="writer">
       <header>
+        <a
+          className="context-logo"
+          href="https://www.context.dev/?utm_source=slopsans&utm_medium=referral"
+          aria-label="Context.dev"
+          target="_blank"
+          rel="noopener"
+        >
+          <img src={contextLogo.src} width="126" alt="" />
+          <img src={contextMark.src} width="28" alt="" />
+        </a>
         <h1>
           <span>Slop</span> Sans
         </h1>
