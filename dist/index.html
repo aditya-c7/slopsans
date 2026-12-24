@@ -76,7 +76,29 @@ const meter = document.createElement('span')
 meter.style.cssText = "position:fixed;top:0;left:0;visibility:hidden;white-space:pre;font:2048px/1 Slop;font-kerning:none;pointer-events:none"
 document.body.append(meter)
 function cleanPassage(input) {
-  return input.trim().split(/\s+/,160).join(' ').replaceAll('’', "'").replaceAll('\\n',' ').replace(/[0-9]+/g,'0').replace(/[^a-zA-Z0 ,.'?!:;-]+/g,' ').replace(/ +/g,' ').trim()
+  return input.trim().replaceAll('’', "'").replaceAll('\\n',' ').replace(/[0-9]+/g,'0').replace(/[^a-zA-Z0 ,.'?!:;-]+/g,' ').replace(/ +/g,' ').trim()
+}
+function windows(input) {
+  const words = input.trim().split(/\s+/).filter(Boolean)
+  if (words.length <= 160) return [words.join(' ')]
+  const out = []
+  for (let start = 0; start < words.length; start += 80) {
+    const slice = words.slice(start, start + 160)
+    if (slice.length < 45) break
+    out.push(slice.join(' '))
+    if (start + 160 >= words.length) break
+  }
+  return out
+}
+function maxScore(input, feature='ss01') {
+  let best = null
+  for (const window of windows(input)) {
+    const text = cleanPassage(window)
+    if (text.length > 8000 || text.split(' ').length < 40) continue
+    const score = scoreDocument(text, feature)
+    if (best === null || score > best) best = score
+  }
+  return best
 }
 const rankCutoff = 1292
 const fontCutoff = -180
@@ -133,7 +155,7 @@ function updateScore() {
       result.textContent = 'Paste 45+ words for a style check.'
       return
     }
-    const suffix = words.length > 160 ? ' · first 160 words' : ''
+    const suffix = words.length > 160 ? ' · scored in 160-word windows' : ''
     if (model.value === 'neural') {
       const sample = passage(box.innerText)
       result.textContent = 'Checking locally…'
@@ -141,14 +163,13 @@ function updateScore() {
         await loadNetwork()
         if (current !== revision) return
         const probability = await neuralScore(sample)
-        if (current === revision) result.textContent = (probability >= 0.5 ? 'Strong AI-style signal' : 'No strong AI-style signal') + suffix
+        if (current === revision) result.textContent = (probability >= 0.5 ? 'Strong AI-style signal' : 'No strong AI-style signal') + (words.length > 160 ? ' · first 160 words' : '')
       } catch {
         if (current === revision) result.textContent = 'MiniLM unavailable. Choose Font or check neural.js.'
       }
       return
     }
-    const text = cleanPassage(box.innerText)
-    if (text.length > 8000 || text.split(' ').length < 40 || !document.fonts.check('16px Slop') || scoreDocument('the') === 0) {
+    if (!document.fonts.check('16px Slop') || scoreDocument('the') === 0) {
       result.textContent = 'Style check unavailable for this passage.'
       return
     }
@@ -157,12 +178,27 @@ function updateScore() {
         result.textContent = 'Combined score unavailable. Check combined.js.'
         return
       }
-      result.textContent = (combinedScore(text) >= 0.5 ? 'Strong AI-style signal' : 'No strong AI-style signal') + suffix
+      let best = null
+      for (const window of windows(box.innerText)) {
+        const text = cleanPassage(window)
+        if (text.length > 8000 || text.split(' ').length < 40) continue
+        const value = combinedScore(text)
+        if (best === null || value > best) best = value
+      }
+      if (best === null) {
+        result.textContent = 'Style check unavailable for this passage.'
+        return
+      }
+      result.textContent = (best >= 0.5 ? 'Strong AI-style signal' : 'No strong AI-style signal') + suffix
       return
     }
     const conservative = model.value === 'conservative'
     const rank = model.value === 'rank'
-    const score = scoreDocument(text, rank ? 'ss03' : conservative ? 'ss02' : 'ss01')
+    const score = maxScore(box.innerText, rank ? 'ss03' : conservative ? 'ss02' : 'ss01')
+    if (score === null) {
+      result.textContent = 'Style check unavailable for this passage.'
+      return
+    }
     const label = score >= (rank ? rankCutoff : conservative ? conservativeCutoff : fontCutoff) ? 'Strong AI-style signal' : 'No strong AI-style signal'
     result.textContent = (conservative ? 'Conservative · ' : '') + label + suffix
   }, 150)

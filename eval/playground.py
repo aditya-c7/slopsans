@@ -73,7 +73,7 @@ with sync_playwright() as pw:
     )
     signal = page.locator("output")
     signal.get_by_text("Strong AI-style signal", exact=False).wait_for()
-    assert "160" in signal.inner_text()
+    assert "windows" in signal.inner_text()
     assert page.evaluate("document.documentElement.scrollWidth<=innerWidth")
     page.screenshot(path=out / "long-320.png")
     assert not requests, requests

@@ -23,7 +23,7 @@
 
 Type **Let that sink in**. Now add **to the sand** directly after the last letter. The underline disappears as soon as “in” becomes “into.”
 
-The font does this with OpenType contextual alternates. The editor saves drafts in this browser, counts words and checks the first 160 words of drafts of at least 45 words. Your text stays in the browser. Open **Examples** for five editable drafts, or use **Drafts** to import Markdown or plain text. **Export** downloads a copy or opens the print dialog for PDF. The [offline editor](dist/index.html) also has optional passage scorers distilled from [DualDet-v3-9B](https://huggingface.co/ecogpt/dualdet-v3-9b) by [EcoGPT](https://ecogpt.com).
+The font does this with OpenType contextual alternates. The editor saves drafts in this browser, counts words and scores drafts of at least 45 words in overlapping 160-word windows. Your text stays in the browser. Open **Examples** for five editable drafts, or use **Drafts** to import Markdown or plain text. **Export** downloads a copy or opens the print dialog for PDF. The [offline editor](dist/index.html) also has optional passage scorers distilled from [DualDet-v3-9B](https://huggingface.co/ecogpt/dualdet-v3-9b) by [EcoGPT](https://ecogpt.com).
 
 ## Install
 
