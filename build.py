@@ -21,6 +21,22 @@ source = Path("source")
 out = Path("dist")
 out.mkdir(exist_ok=True)
 
+# Distinct cmap glyphs that should match ASCII space or hyphen in calt.
+# HarfBuzz already maps missing default-ignorables onto a skipped space glyph,
+# and U+3000 onto a real space, so those do not need class folding.
+SPACE_CODEPOINTS = (
+    0x20,
+    0xA0,
+    *range(0x2000, 0x200B),
+    0x202F,
+    0x205F,
+)
+HYPHEN_CODEPOINTS = (0x2D, 0x2010, 0x2011)
+
+
+def glyphs_for(cmap, codepoints):
+    return sorted({cmap[cp] for cp in codepoints if cp in cmap})
+
 
 def learned_pairs():
     # Two categorical features, with add-one smoothing and equal class priors.
@@ -197,7 +213,13 @@ def features(groups, letters):
     for i, group in enumerate(groups.values()):
         yield f"@c{i} = [{' '.join(group)}];"
     yield "@word = [" + " ".join(sorted(letters)) + "];"
-    yield "@gap = [@word space hyphen quotesingle quoteright];"
+    yield (
+        "@gap = [@word "
+        + " ".join(groups[" "])
+        + " "
+        + " ".join(groups["-"])
+        + " quotesingle quoteright];"
+    )
     yield (
         "lookup Paint { sub ["
         + " ".join(names)
@@ -273,6 +295,8 @@ def main():
         + [(c, c) for c in " ,.-?!—:0123456789"]
         + [("'", "'’")]
     }
+    groups[" "] = glyphs_for(cmap, SPACE_CODEPOINTS)
+    groups["-"] = glyphs_for(cmap, HYPHEN_CODEPOINTS)
     letters = {g for c in ascii_lowercase for g in groups[c]}
     underlines(font, set().union(*groups.values()))
     font.getReverseGlyphMap(rebuild=True)

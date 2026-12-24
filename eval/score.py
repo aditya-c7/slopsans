@@ -11,6 +11,11 @@ from playwright.sync_api import sync_playwright
 
 
 def clean(s):
+    for mark in "\u00ad\u200b\u200c\u200d\u2060\ufeff":
+        s = s.replace(mark, "")
+    for space in "\u00a0\u1680\u2000\u2001\u2002\u2003\u2004\u2005\u2006\u2007\u2008\u2009\u200a\u202f\u205f\u3000":
+        s = s.replace(space, " ")
+    s = s.replace("\u2010", "-").replace("\u2011", "-")
     s = " ".join(s.replace("’", "'").split()[:160])
     return (
         " "

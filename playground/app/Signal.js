@@ -11,6 +11,9 @@ export default function Signal({ text, words }) {
       await document.fonts.ready;
       if (cancelled || !document.fonts.check('17px Slop')) return;
       const sample = text
+        .replace(/[\u00AD\u200B\u200C\u200D\u2060\uFEFF]/g, '')
+        .replace(/[\u00A0\u1680\u2000-\u200A\u202F\u205F\u3000]/g, ' ')
+        .replace(/[\u2010\u2011]/g, '-')
         .trim()
         .split(/\s+/, 160)
         .join(' ')

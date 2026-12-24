@@ -8,7 +8,7 @@ Open index.html in Chrome and select Tech for a longer example. The TTF is insta
 
 ## What the font does
 
-- OpenType contextual alternates (GSUB calt) underline English clichés as you type. The compiler expands curated templates, mines phrases from paired corpora and fits a small Naive Bayes model to labeled word pairs. COLR paints the red lines with a monochrome fallback. No script is needed for highlighting.
+- OpenType contextual alternates (GSUB calt) underline English clichés as you type. The compiler expands curated templates, mines phrases from paired corpora and fits a small Naive Bayes model to labeled word pairs. Space and hyphen classes include the Unicode spaces and hyphen variants that ship in the font, so NBSP or a non-breaking hyphen still matches. COLR paints the red lines with a monochrome fallback. No script is needed for highlighting.
 - Stylistic set 3 (GPOS ss03) computes the default document score. Each matching character sequence changes the advance width by a learned integer weight. The editor preprocesses up to 160 words, measures a hidden copy with ss03 off and on, and compares the difference to the calibrated cutoff. This runs locally. The offline editor also offers a probability model via ss01 and a conservative model via ss02. Leave all three sets off in visible text. Other editors would need to implement the same measurement to display a passage result.
 - Font + local classifier combines the ss01 and ss02 widths and the cleaned character and word counts using 55 small trees in combined.js. The trees were fitted on the calibration split.
 - MiniLM runs separately in the offline editor. Selecting it loads a 44 MiB local bundle containing the model, tokenizer and ONNX Runtime Web. It never changes the underlines.
