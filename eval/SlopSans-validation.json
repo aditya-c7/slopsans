@@ -1,5 +1,5 @@
 {
-  "sha256": "5f495d20ce53e69676b89c1aaca9e41cd68ac12ef28c388aebfe43002c5aeec4",
+  "sha256": "b950a6ff7464983b733f6688f6bc423c9562f66bb4dea181065818dec7980d90",
   "misses": [],
   "validation": [
     {
@@ -33,7 +33,7 @@
       "text": "The old market is a vibrant tapestry of cultures and cuisines.",
       "target": "vibrant tapestry",
       "genre": "article",
-      "rendered": "The old market is a [vibrant tapestry of cultures] and cuisines.",
+      "rendered": "The old market is [a vibrant tapestry] of cultures and cuisines.",
       "partial": true,
       "hit": true,
       "false_alarm": false
@@ -1084,5 +1084,5 @@
     }
   ],
   "meets_goal": true,
-  "ms_per_pass": 4.98
+  "ms_per_pass": 9.42
 }

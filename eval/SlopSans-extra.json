@@ -1,5 +1,5 @@
 {
-  "sha256": "5f495d20ce53e69676b89c1aaca9e41cd68ac12ef28c388aebfe43002c5aeec4",
+  "sha256": "b950a6ff7464983b733f6688f6bc423c9562f66bb4dea181065818dec7980d90",
   "misses": [],
   "extra": [
     {
@@ -33,9 +33,9 @@
       "text": "I was particularly impressed by your work on the Chicago project.",
       "target": "particularly impressed by",
       "genre": "email",
-      "rendered": "I was particularly impressed by your work on the Chicago project.",
-      "partial": false,
-      "hit": false,
+      "rendered": "I was [particularly impressed by] your work on the Chicago project.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -69,9 +69,9 @@
       "text": "This milestone wouldn’t have been possible without your support.",
       "target": "wouldn’t have been possible without",
       "genre": "email",
-      "rendered": "This milestone wouldn’t have been possible without your support.",
-      "partial": false,
-      "hit": false,
+      "rendered": "This milestone [wouldn’t have been possible without] your support.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -87,27 +87,27 @@
       "text": "Your dedication and hard work have made a real difference.",
       "target": "dedication and hard work",
       "genre": "email",
-      "rendered": "Your dedication and hard work have made a real difference.",
-      "partial": false,
-      "hit": false,
+      "rendered": "Your [dedication and hard work] have made a real difference.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "I’d love to explore how we can help your team grow.",
       "target": "explore how we can",
       "genre": "email",
-      "rendered": "I’d love to explore how we can help your team grow.",
-      "partial": false,
-      "hit": false,
+      "rendered": "I’d love to [explore how we can] help your team grow.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "We help small businesses drive meaningful results through email marketing.",
       "target": "drive meaningful results",
       "genre": "email",
-      "rendered": "We help small businesses drive meaningful results through email marketing.",
-      "partial": false,
-      "hit": false,
+      "rendered": "We help small businesses [drive meaningful results] through email marketing.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -123,18 +123,18 @@
       "text": "We can build a plan tailored to your specific needs.",
       "target": "tailored to your specific needs",
       "genre": "email",
-      "rendered": "We can build a plan tailored to your specific needs.",
-      "partial": false,
-      "hit": false,
+      "rendered": "We can build a plan [tailored to your specific needs].",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "Let's discuss how we can bring your vision to life.",
       "target": "bring your vision to life",
       "genre": "email",
-      "rendered": "Let's discuss how we can bring your vision to life.",
-      "partial": false,
-      "hit": false,
+      "rendered": "Let's discuss how we can [bring your vision to life].",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -465,9 +465,9 @@
       "text": "This might ruffle some feathers, but your brand doesn’t need a podcast.",
       "target": "ruffle some feathers",
       "genre": "social",
-      "rendered": "This might ruffle some feathers, but your brand doesn’t need a podcast.",
-      "partial": false,
-      "hit": false,
+      "rendered": "This might [ruffle some feathers], but your brand doesn’t need a podcast.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -519,9 +519,9 @@
       "text": "In case you needed to hear this, you’re doing better than you think.",
       "target": "In case you needed to hear this",
       "genre": "social",
-      "rendered": "In case you needed to hear this, you’re doing better than you think.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[In case you needed to hear this], you’re doing better than you think.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -546,27 +546,27 @@
       "text": "It's a marathon, not a sprint.",
       "target": "It's a marathon, not a sprint",
       "genre": "social",
-      "rendered": "It's a marathon, not a sprint.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[It's a marathon, not a sprint].",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "Done is better than perfect when you’re shipping your first product.",
       "target": "Done is better than perfect",
       "genre": "social",
-      "rendered": "Done is better than perfect when you’re shipping your first product.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[Done is better than perfect] when you’re shipping your first product.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "This one change completely changed the way I plan my week.",
       "target": "completely changed the way",
       "genre": "social",
-      "rendered": "This one change completely changed the way I plan my week.",
-      "partial": false,
-      "hit": false,
+      "rendered": "This one change [completely changed the way] I plan my week.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -582,9 +582,9 @@
       "text": "I wish I knew this before I hired my first employee.",
       "target": "I wish I knew this",
       "genre": "social",
-      "rendered": "I wish I knew this before I hired my first employee.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[I wish I knew this] before I hired my first employee.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -645,9 +645,9 @@
       "text": "The real magic happens when you stop chasing likes.",
       "target": "The real magic happens",
       "genre": "social",
-      "rendered": "The real magic happens when you stop chasing likes.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[The real magic happens] when you stop chasing likes.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -672,9 +672,9 @@
       "text": "Who’s ready to take things to the next level this summer?",
       "target": "take things to the next level",
       "genre": "social",
-      "rendered": "Who’s ready to take things to the next level this summer?",
-      "partial": false,
-      "hit": false,
+      "rendered": "Who’s ready to [take things to the next level] this summer?",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -924,9 +924,9 @@
       "text": "First things first, we need a clean environment.",
       "target": "First things first",
       "genre": "technical",
-      "rendered": "First things first, we need a clean environment.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[First things first], we need a clean environment.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -951,9 +951,9 @@
       "text": "By the end of this tutorial, you’ll have a working dashboard.",
       "target": "By the end of this tutorial",
       "genre": "technical",
-      "rendered": "[By the end of this] tutorial, you’ll have a working dashboard.",
+      "rendered": "[By the end of this tutorial], you’ll have a working dashboard.",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -978,9 +978,9 @@
       "text": "The key takeaway is that writes are asynchronous.",
       "target": "The key takeaway",
       "genre": "technical",
-      "rendered": "The key takeaway is that writes are asynchronous.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[The key takeaway] is that writes are asynchronous.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1068,18 +1068,18 @@
       "text": "This gives us a solid foundation for building more complex features.",
       "target": "a solid foundation for",
       "genre": "technical",
-      "rendered": "This gives us a solid foundation for building more complex features.",
-      "partial": false,
-      "hit": false,
+      "rendered": "This gives us [a solid foundation for] building more complex features.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "The client is designed to handle errors gracefully.",
       "target": "handle errors gracefully",
       "genre": "technical",
-      "rendered": "The client is designed to handle errors gracefully.",
-      "partial": false,
-      "hit": false,
+      "rendered": "The client is designed to [handle errors gracefully].",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1095,9 +1095,9 @@
       "text": "This pattern strikes a balance between performance and readability.",
       "target": "strikes a balance between",
       "genre": "technical",
-      "rendered": "This pattern strikes a balance between performance and readability.",
-      "partial": false,
-      "hit": false,
+      "rendered": "This pattern [strikes a balance between] performance and readability.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1401,9 +1401,9 @@
       "text": "The city has become a hub for innovation in renewable energy.",
       "target": "a hub for innovation",
       "genre": "article",
-      "rendered": "The city has become a hub for innovation in renewable energy.",
-      "partial": false,
-      "hit": false,
+      "rendered": "The city has become [a hub for innovation] in renewable energy.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1428,27 +1428,27 @@
       "text": "The waterfront is a vibrant tapestry of sights and sounds.",
       "target": "a vibrant tapestry",
       "genre": "article",
-      "rendered": "The waterfront is a [vibrant tapestry of] sights and sounds.",
+      "rendered": "The waterfront is [a vibrant tapestry] of sights and sounds.",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "Visitors can immerse themselves in the local culture.",
       "target": "immerse themselves in",
       "genre": "article",
-      "rendered": "Visitors can immerse themselves in the local culture.",
-      "partial": false,
-      "hit": false,
+      "rendered": "Visitors can [immerse themselves in] the local culture.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "The trail takes hikers off the beaten path and into the forest.",
       "target": "off the beaten path",
       "genre": "article",
-      "rendered": "The trail takes hikers off the beaten path and into the forest.",
-      "partial": false,
-      "hit": false,
+      "rendered": "The trail takes hikers [off the beaten path] and into the forest.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1464,9 +1464,9 @@
       "text": "The gardens provide a welcome respite from the summer heat.",
       "target": "a welcome respite",
       "genre": "article",
-      "rendered": "The gardens provide a welcome respite from the summer heat.",
-      "partial": false,
-      "hit": false,
+      "rendered": "The gardens provide [a welcome respite] from the summer heat.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1482,9 +1482,9 @@
       "text": "The film leaves a lasting impression on audiences of all ages.",
       "target": "leaves a lasting impression",
       "genre": "article",
-      "rendered": "The film leaves [a lasting impression] on audiences of all ages.",
+      "rendered": "The film [leaves a lasting impression] on audiences of all ages.",
       "partial": true,
-      "hit": false,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1500,9 +1500,9 @@
       "text": "The findings highlight the need for better access to care.",
       "target": "highlight the need for",
       "genre": "article",
-      "rendered": "The findings highlight the need for better access to care.",
-      "partial": false,
-      "hit": false,
+      "rendered": "The findings [highlight the need for] better access to care.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1527,9 +1527,9 @@
       "text": "The causes of burnout are complex and multifaceted.",
       "target": "complex and multifaceted",
       "genre": "article",
-      "rendered": "The causes of burnout are complex and multifaceted.",
-      "partial": false,
-      "hit": false,
+      "rendered": "The causes of burnout are [complex and multifaceted].",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1554,18 +1554,18 @@
       "text": "Researchers are only scratching the surface of what these cells can do.",
       "target": "only scratching the surface",
       "genre": "article",
-      "rendered": "Researchers are only scratching the surface of what these cells can do.",
-      "partial": false,
-      "hit": false,
+      "rendered": "Researchers are [only scratching the surface] of what these cells can do.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
       "text": "The challenge lies in turning promises into action.",
       "target": "The challenge lies in",
       "genre": "article",
-      "rendered": "The challenge lies in turning promises into action.",
-      "partial": false,
-      "hit": false,
+      "rendered": "[The challenge lies in] turning promises into action.",
+      "partial": true,
+      "hit": true,
       "false_alarm": false
     },
     {
@@ -1803,6 +1803,6 @@
       "false_alarm": false
     }
   ],
-  "meets_goal": false,
-  "ms_per_pass": 5.68
+  "meets_goal": true,
+  "ms_per_pass": 9.76
 }

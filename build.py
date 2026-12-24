@@ -163,6 +163,9 @@ def dictionary(font, groups, words, letters):
     )
 
 
+# These cues stay boundary-sensitive: a following word often makes them literal.
+# Discourse markers such as "the key takeaway" are matched by the dictionary so
+# they still underline in running text.
 CUES = [
     "here's the thing",
     "the best part?",
@@ -175,7 +178,6 @@ CUES = [
     "let that sink in",
     "here's the catch",
     "the bottom line",
-    "the key takeaway",
     "the takeaway",
     "think again",
     "picture this",
